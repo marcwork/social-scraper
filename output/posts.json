@@ -1,0 +1,2841 @@
+[
+  {
+    "platform": "devto",
+    "post_id": "3788617",
+    "title": "LLM API pricing comparison: one schema across all 7 providers for $5.05/1K",
+    "content": "Quick answer: There is no unified official API for LLM pricing. OpenAI, Anthropic, Google, Mistral,...",
+    "author": "devil_scrapes",
+    "url": "https://dev.to/devil_scrapes/llm-api-pricing-comparison-one-schema-across-all-7-providers-for-5051k-22n3",
+    "timestamp": "2026-06-02T05:30:48",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "webscraping",
+      "python",
+      "apify",
+      "ai"
+    ],
+    "metadata": {
+      "reading_time": 8,
+      "cover_image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fr90pv2lo5vgrjdzu7g4p.png",
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:19.426298",
+    "content_hash": "ca88ec24dc385d5b"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3800181",
+    "title": "I Tested DeepSeek V4 Flash and GPT-4o Side by Side — Here's the Real-World Performance Data",
+    "content": "Here's the thing: if you’ve been building AI applications for any length of time, you know the pain...",
+    "author": "rileykim",
+    "url": "https://dev.to/rileykim/i-tested-deepseek-v4-flash-and-gpt-4o-side-by-side-heres-the-real-world-performance-data-3ghc",
+    "timestamp": "2026-06-02T05:23:01",
+    "score": 5,
+    "num_comments": 0,
+    "tags": [
+      "machinelearning",
+      "tutorial",
+      "ai",
+      "python"
+    ],
+    "metadata": {
+      "reading_time": 6,
+      "cover_image": null,
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:19.426263",
+    "content_hash": "67a88daafceed962"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1tug019",
+    "title": "TIL George Clooney once gave 14 of his friends $1 million each",
+    "content": "&#32; submitted by &#32; /u/jsakic99 &#32; to &#32; r/todayilearned [link] &#32; [comments]",
+    "author": "jsakic99",
+    "url": "https://www.reddit.com/r/todayilearned/comments/1tug019/til_george_clooney_once_gave_14_of_his_friends_1/",
+    "timestamp": "2026-06-02T04:16:23",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/todayilearned"
+    ],
+    "metadata": {
+      "subreddit": "r/todayilearned",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:34.825323",
+    "content_hash": "8744db3589d06c27"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3799818",
+    "title": "Rompiendo la cuarta pared en Ren'Py: El \"Efecto Monika\" y la Esfera Matemática (Parte 1)",
+    "content": "¿Te acuerdas de la primera vez que jugaste Doki Doki Literature Club y Monika te llamó por tu nombre...",
+    "author": "abrazos_programacion",
+    "url": "https://dev.to/abrazos_programacion/rompiendo-la-cuarta-pared-en-renpy-el-efecto-monika-y-la-esfera-matematica-parte-1-chm",
+    "timestamp": "2026-06-02T03:48:29",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "renpy",
+      "python",
+      "tutorial",
+      "programming"
+    ],
+    "metadata": {
+      "reading_time": 2,
+      "cover_image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fydi339agxbiiunplsm8s.jpg",
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:19.426286",
+    "content_hash": "63f6943dabaab523"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1tuerpw",
+    "title": "He's absolutely right.",
+    "content": "&#32; submitted by &#32; /u/Shoe_boooo &#32; to &#32; r/NonPoliticalTwitter [link] &#32; [comments]",
+    "author": "Shoe_boooo",
+    "url": "https://www.reddit.com/r/NonPoliticalTwitter/comments/1tuerpw/hes_absolutely_right/",
+    "timestamp": "2026-06-02T03:17:26",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/NonPoliticalTwitter"
+    ],
+    "metadata": {
+      "subreddit": "r/NonPoliticalTwitter",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:34.825395",
+    "content_hash": "8d6cbd93bbccdcbd"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3799688",
+    "title": "DeepSeek vs Qwen vs Kimi vs GLM: Which Chinese AI Model Actually Wins in 2026?",
+    "content": "Let me start with a confession: I'm a data scientist who's been burned by hype more times than I care...",
+    "author": "bolddeck",
+    "url": "https://dev.to/bolddeck/deepseek-vs-qwen-vs-kimi-vs-glm-which-chinese-ai-model-actually-wins-in-2026-4f9l",
+    "timestamp": "2026-06-02T03:17:21",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "api",
+      "machinelearning",
+      "programming",
+      "python"
+    ],
+    "metadata": {
+      "reading_time": 9,
+      "cover_image": null,
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:19.426292",
+    "content_hash": "64c3b7c4726b2436"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1tueaws",
+    "title": "Quote of the day by Oracle co-founder Larry Ellison: \"Citizens will be on their best behavior, because we’re constantly recording and reporting everything that is going on\" — a dire warning on the erosion of privacy",
+    "content": "&#32; submitted by &#32; /u/T_Shurt &#32; to &#32; r/technology [link] &#32; [comments]",
+    "author": "T_Shurt",
+    "url": "https://www.reddit.com/r/technology/comments/1tueaws/quote_of_the_day_by_oracle_cofounder_larry/",
+    "timestamp": "2026-06-02T02:55:58",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/technology"
+    ],
+    "metadata": {
+      "subreddit": "r/technology",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:34.825056",
+    "content_hash": "e2399ff5fcaccdff"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1tuea0v",
+    "title": "Howard Stern's longtime cohost Robin Quivers announces she's cancer-free after 14 years",
+    "content": "&#32; submitted by &#32; /u/BreakfastTop6899 &#32; to &#32; r/UpliftingNews [link] &#32; [comments]",
+    "author": "BreakfastTop6899",
+    "url": "https://www.reddit.com/r/UpliftingNews/comments/1tuea0v/howard_sterns_longtime_cohost_robin_quivers/",
+    "timestamp": "2026-06-02T02:54:52",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/UpliftingNews"
+    ],
+    "metadata": {
+      "subreddit": "r/UpliftingNews",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:34.825342",
+    "content_hash": "f724e5616ba17b82"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3799484",
+    "title": "Polymarket's price WebSocket can stall while connected (and the docs won't warn you)",
+    "content": "Polymarket streams live crypto prices over its Real-Time Data Socket (RTDS) at...",
+    "author": "bluewhale-quant-lab",
+    "url": "https://dev.to/bluewhale-quant-lab/polymarkets-price-websocket-can-stall-while-connected-and-the-docs-wont-warn-you-gc3",
+    "timestamp": "2026-06-02T02:15:17",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "python",
+      "websocket",
+      "api",
+      "trading"
+    ],
+    "metadata": {
+      "reading_time": 2,
+      "cover_image": null,
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:19.426295",
+    "content_hash": "ec2cd4b2c5302715"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3799447",
+    "title": "Amazon OpenSearch Vector Search Explained for RAG Systems",
+    "content": "In this article, we will understand how vector search works in Amazon OpenSearch and how to use it as...",
+    "author": "jubinsoni",
+    "url": "https://dev.to/jubinsoni/amazon-opensearch-vector-search-explained-for-rag-systems-chj",
+    "timestamp": "2026-06-02T02:02:29",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "aws",
+      "opensearch",
+      "machinelearning",
+      "python"
+    ],
+    "metadata": {
+      "reading_time": 10,
+      "cover_image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fvh1tvmoz57tknmxs4gdf.png",
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:19.426267",
+    "content_hash": "6920e183359d47ac"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3799413",
+    "title": "How I Cut My Client's Image Analysis Costs by 90% — A Multimodal API Showdown for 2026",
+    "content": "Look, I'll be straight with you: when a client came to me last month asking for a system that could...",
+    "author": "fiercedash",
+    "url": "https://dev.to/fiercedash/how-i-cut-my-clients-image-analysis-costs-by-90-a-multimodal-api-showdown-for-2026-48gn",
+    "timestamp": "2026-06-02T01:53:15",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "programming",
+      "deepseek",
+      "machinelearning",
+      "python"
+    ],
+    "metadata": {
+      "reading_time": 9,
+      "cover_image": null,
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:19.426271",
+    "content_hash": "76884b47c95bbbec"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "48364800",
+    "title": "macOS needs its grid back",
+    "content": "",
+    "author": "ranebo",
+    "url": "https://blog.hopefullyuseful.com/blog/macos-needs-its-grid-back/",
+    "timestamp": "2026-06-02T01:28:34",
+    "score": 168,
+    "num_comments": 32,
+    "tags": [],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=48364800",
+      "type": "story"
+    },
+    "scraped_at": "2026-06-02T05:56:36.094960",
+    "content_hash": "fd399e1ebee4a20a"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1tucb6i",
+    "title": "There’s no way this guy is doing anything useful",
+    "content": "&#32; submitted by &#32; /u/Suggestive-Syntax &#32; to &#32; r/StarWars [link] &#32; [comments]",
+    "author": "Suggestive-Syntax",
+    "url": "https://www.reddit.com/r/StarWars/comments/1tucb6i/theres_no_way_this_guy_is_doing_anything_useful/",
+    "timestamp": "2026-06-02T01:26:09",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/StarWars"
+    ],
+    "metadata": {
+      "subreddit": "r/StarWars",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:34.825129",
+    "content_hash": "1682e91b0f2d28f0"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "48364754",
+    "title": "Crystal Nights (2008)",
+    "content": "",
+    "author": "rorylawless",
+    "url": "https://www.gregegan.net/MISC/CRYSTAL/Crystal.html",
+    "timestamp": "2026-06-02T01:22:42",
+    "score": 27,
+    "num_comments": 4,
+    "tags": [],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=48364754",
+      "type": "story"
+    },
+    "scraped_at": "2026-06-02T05:56:42.614926",
+    "content_hash": "e271f71902e5655b"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "48364620",
+    "title": "How is Groq raising more money?",
+    "content": "",
+    "author": "hasheddan",
+    "url": "https://www.zach.be/p/how-the-hell-is-groq-raising-more",
+    "timestamp": "2026-06-02T01:05:29",
+    "score": 74,
+    "num_comments": 11,
+    "tags": [],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=48364620",
+      "type": "story"
+    },
+    "scraped_at": "2026-06-02T05:56:37.598568",
+    "content_hash": "e648a0fa8d1a87c4"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3799193",
+    "title": "From Manual Checks to Pytest + Vector DB: 10x Faster AI Agent Memory Testing",
+    "content": "At 2 a.m., I was jolted awake by an alert call. A user was complaining that our AI customer service...",
+    "author": "_eb7f2a654e97a60ae9f96e",
+    "url": "https://dev.to/_eb7f2a654e97a60ae9f96e/from-manual-checks-to-pytest-vector-db-10x-faster-ai-agent-memory-testing-14ja",
+    "timestamp": "2026-06-02T01:04:34",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "python",
+      "programming"
+    ],
+    "metadata": {
+      "reading_time": 6,
+      "cover_image": null,
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:19.426274",
+    "content_hash": "03b720db602c6cb0"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1tubodq",
+    "title": "They kinda the same",
+    "content": "&#32; submitted by &#32; /u/RomeoRosso &#32; to &#32; r/OneOrangeBraincell [link] &#32; [comments]",
+    "author": "RomeoRosso",
+    "url": "https://www.reddit.com/r/OneOrangeBraincell/comments/1tubodq/they_kinda_the_same/",
+    "timestamp": "2026-06-02T00:58:17",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/OneOrangeBraincell"
+    ],
+    "metadata": {
+      "subreddit": "r/OneOrangeBraincell",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:34.825305",
+    "content_hash": "c9a8bebb22e29bcd"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3799141",
+    "title": "Celery loses 8% of your tasks by default. Here's the reliability layer I built to fix that.",
+    "content": "Celery is one of the most widely deployed task queue systems in Python. It is also, by default, a...",
+    "author": "akoladefaj",
+    "url": "https://dev.to/akoladefaj/celery-loses-8-of-your-tasks-by-default-heres-the-reliability-layer-i-built-to-fix-that-40mc",
+    "timestamp": "2026-06-02T00:47:11",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "python",
+      "celery",
+      "webdev",
+      "opensource"
+    ],
+    "metadata": {
+      "reading_time": 7,
+      "cover_image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2F1fypd6c37u1hpait9u0s.png",
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:19.426277",
+    "content_hash": "fba1a40e60cadac2"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3799071",
+    "title": "The Developer's Guide to Breaking Free from Proprietary Multimodal AI",
+    "content": "I've been around the AI block long enough to remember when \"multimodal\" meant you had to stitch...",
+    "author": "swift-logic-io218",
+    "url": "https://dev.to/swift-logic-io218/the-developers-guide-to-breaking-free-from-proprietary-multimodal-ai-2efd",
+    "timestamp": "2026-06-02T00:29:09",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "webdev",
+      "deepseek",
+      "machinelearning",
+      "python"
+    ],
+    "metadata": {
+      "reading_time": 8,
+      "cover_image": null,
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:19.426280",
+    "content_hash": "57ce90ca015f8b8a"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3798998",
+    "title": "I built an AI agent that reads codebases so you don't have to",
+    "content": "Every developer has felt it. You join a new project, someone points you at a GitHub repo, and says...",
+    "author": "shorworry",
+    "url": "https://dev.to/shorworry/i-built-an-ai-agent-that-reads-codebases-so-you-dont-have-to-2nkb",
+    "timestamp": "2026-06-02T00:14:28",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "ai",
+      "python",
+      "productivity"
+    ],
+    "metadata": {
+      "reading_time": 3,
+      "cover_image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Firsbpesuz6eriqr2fng7.png",
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:19.426283",
+    "content_hash": "68f2f7031f25eeaf"
+  },
+  {
+    "platform": "lobsters",
+    "post_id": "y0euno",
+    "title": "Why Janet? (2023)",
+    "content": "",
+    "author": "wezm",
+    "url": "https://ianthehenry.com/posts/why-janet/",
+    "timestamp": "2026-06-01T23:51:02",
+    "score": 4,
+    "num_comments": 1,
+    "tags": [
+      "lisp"
+    ],
+    "metadata": {
+      "comments_url": "https://lobste.rs/s/y0euno/why_janet_2023",
+      "short_id_url": "https://lobste.rs/s/y0euno"
+    },
+    "scraped_at": "2026-06-02T05:56:43.370040",
+    "content_hash": "57187659886fd052"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "48364055",
+    "title": "Can the stockmarket swallow Anthropic, SpaceX and OpenAI?",
+    "content": "<a href=\"https:&#x2F;&#x2F;archive.ph&#x2F;nKEVw\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.ph&#x2F;nKEVw</a>",
+    "author": "1vuio0pswjnm7",
+    "url": "https://www.economist.com/finance-and-economics/2026/06/01/can-the-stockmarket-swallow-anthropic-spacex-and-openai",
+    "timestamp": "2026-06-01T23:45:46",
+    "score": 231,
+    "num_comments": 29,
+    "tags": [],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=48364055",
+      "type": "story"
+    },
+    "scraped_at": "2026-06-02T05:56:36.608615",
+    "content_hash": "70dc6165858d6e3a"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1tu9irv",
+    "title": "I took a zoomed in photo of a road from a plane and the cars look like it's AI",
+    "content": "&#32; submitted by &#32; /u/PTV420 &#32; to &#32; r/mildlyinteresting [link] &#32; [comments]",
+    "author": "PTV420",
+    "url": "https://www.reddit.com/r/mildlyinteresting/comments/1tu9irv/i_took_a_zoomed_in_photo_of_a_road_from_a_plane/",
+    "timestamp": "2026-06-01T23:26:10",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/mildlyinteresting"
+    ],
+    "metadata": {
+      "subreddit": "r/mildlyinteresting",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:34.825359",
+    "content_hash": "6191f881543e6d1f"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "48363765",
+    "title": "Chipotlai Max",
+    "content": "",
+    "author": "nigelgutzmann",
+    "url": "https://github.com/cyberpapiii/chipotlai-max",
+    "timestamp": "2026-06-01T23:06:35",
+    "score": 148,
+    "num_comments": 14,
+    "tags": [],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=48363765",
+      "type": "story"
+    },
+    "scraped_at": "2026-06-02T05:56:38.101527",
+    "content_hash": "ca92dbde89f59ddb"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1tu7g2j",
+    "title": "Forgot I had lipstick on and kissed him",
+    "content": "&#32; submitted by &#32; /u/alaeh_potato &#32; to &#32; r/aww [link] &#32; [comments]",
+    "author": "alaeh_potato",
+    "url": "https://www.reddit.com/r/aww/comments/1tu7g2j/forgot_i_had_lipstick_on_and_kissed_him/",
+    "timestamp": "2026-06-01T22:05:37",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/aww"
+    ],
+    "metadata": {
+      "subreddit": "r/aww",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:34.825167",
+    "content_hash": "c7901f031d6f439a"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "48363132",
+    "title": "OpenAI frontier models and Codex are now available on AWS",
+    "content": "",
+    "author": "typpo",
+    "url": "https://openai.com/index/openai-frontier-models-and-codex-are-now-available-on-aws/",
+    "timestamp": "2026-06-01T21:50:02",
+    "score": 213,
+    "num_comments": 22,
+    "tags": [],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=48363132",
+      "type": "story"
+    },
+    "scraped_at": "2026-06-02T05:56:37.096229",
+    "content_hash": "5d2265e1d8ed3925"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1tu6vp0",
+    "title": "Update on snooping roommate",
+    "content": "We had a talk on Sunday. I asked her why she went into my room even though she knew I had gone on a trip. She had seen me leaving with my luggage and my dog. She said that she sees and talks to so many people every day that she forgets who is who and who said what, so she didn’t remember that I had gone away (from literally the day before she saw me leaving.) I asked her, “If you knocked on my door, called my name, and got no answer, which meant I wasn’t there, why did you still go into my room to invite me to dinner?” She replied, “Because I wanted to check if you were there or not.” I told her that whether I was there or not was none of her business and that she didn’t need to check on me. She then said she was trying to make sure she wasn’t being disruptive with noise. I responded, “So you knocked loudly on my door to avoid disturbing me? That doesn’t make any sense. What if I had been sleeping?” Anyway, she said she doesn’t care about privacy, referring to herself. She said she wouldn’t care if I went into her room looking for her. I told her that we’re different people with different boundaries. She said she would never do it again and that she didn’t realize it was going to become such a huge problem. She also said there was too much drama surrounding the situation. I also asked her why she had looked around my room about a week earlier. This wasn’t the first time—it was the second time. And she said flustered : TO CHECK ON YOU! If you were there or not? I told her that we had only met a month ago. She’s not a friend or family member, so I don’t understand why she felt the need to check whether I was there or to go into my room. Now she’s coming up with the idea to put a sign on our door if we are there or not. Like huh? Why do I have to tell you all the time if I’m here or not? Anyway, there’s bad blood between us now. She’s upset and has become very defensive about the whole situation. BTW, she leaves as soon as she sees the camera. She had no idea there was",
+    "author": "healermoonchild",
+    "url": "https://www.reddit.com/r/mildlyinfuriating/comments/1tu6vp0/update_on_snooping_roommate/",
+    "timestamp": "2026-06-01T21:45:09",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/mildlyinfuriating"
+    ],
+    "metadata": {
+      "subreddit": "r/mildlyinfuriating",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:34.825285",
+    "content_hash": "e6ce77ba2b1dad9b"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1tu659e",
+    "title": "Appreciative kids are the best!",
+    "content": "&#32; submitted by &#32; /u/JudgeJudyJr &#32; to &#32; r/MadeMeSmile [link] &#32; [comments]",
+    "author": "JudgeJudyJr",
+    "url": "https://www.reddit.com/r/MadeMeSmile/comments/1tu659e/appreciative_kids_are_the_best/",
+    "timestamp": "2026-06-01T21:18:34",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/MadeMeSmile"
+    ],
+    "metadata": {
+      "subreddit": "r/MadeMeSmile",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:34.825377",
+    "content_hash": "a4b8615cdeb0e1c3"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "48362347",
+    "title": "Debug Project",
+    "content": "",
+    "author": "Eridanus2",
+    "url": "https://debug.com/",
+    "timestamp": "2026-06-01T20:40:13",
+    "score": 187,
+    "num_comments": 30,
+    "tags": [],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=48362347",
+      "type": "story"
+    },
+    "scraped_at": "2026-06-02T05:56:39.101683",
+    "content_hash": "0949b4b33c4fb63b"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3798036",
+    "title": "Two-Way SMS Conversations on AWS",
+    "content": "Build two-way SMS conversations on AWS using the Sinch Conversation API: a webhook that validates and enqueues inbound messages, a processor that runs your logic, and a dedicated sender for all outbound traffic. TypeScript and Python, SAM deployment.",
+    "author": "gunnargrosch",
+    "url": "https://dev.to/gunnargrosch/two-way-sms-conversations-on-aws-103o",
+    "timestamp": "2026-06-01T19:39:17",
+    "score": 4,
+    "num_comments": 0,
+    "tags": [
+      "aws",
+      "serverless",
+      "python",
+      "typescript"
+    ],
+    "metadata": {
+      "reading_time": 10,
+      "cover_image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fy8al1y2gfqn8tr58expb.png",
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:19.426289",
+    "content_hash": "3fabf515db5f5d6e"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "48360054",
+    "title": "Should you normalize RGB values by 255 or 256?",
+    "content": "",
+    "author": "pplanu",
+    "url": "https://30fps.net/pages/255-vs-256-division/",
+    "timestamp": "2026-06-01T17:37:20",
+    "score": 229,
+    "num_comments": 27,
+    "tags": [],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=48360054",
+      "type": "story"
+    },
+    "scraped_at": "2026-06-02T05:56:41.602473",
+    "content_hash": "26eb7580ab965338"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1ttyi5r",
+    "title": "In the UAE, the nose greeting is called khushmak: two men lightly touch noses as a traditional greeting to show respect and familiarity.",
+    "content": "&#32; submitted by &#32; /u/Expert_Koala_8691 &#32; to &#32; r/interestingasfuck [link] &#32; [comments]",
+    "author": "Expert_Koala_8691",
+    "url": "https://www.reddit.com/r/interestingasfuck/comments/1ttyi5r/in_the_uae_the_nose_greeting_is_called_khushmak/",
+    "timestamp": "2026-06-01T17:01:59",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/interestingasfuck"
+    ],
+    "metadata": {
+      "subreddit": "r/interestingasfuck",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:34.825149",
+    "content_hash": "5ccfb83f50ee1556"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "48359232",
+    "title": "AI Agent Guidelines for CS336 at Stanford",
+    "content": "",
+    "author": "prakashqwerty",
+    "url": "https://github.com/stanford-cs336/assignment1-basics/blob/main/CLAUDE.md",
+    "timestamp": "2026-06-01T16:41:49",
+    "score": 373,
+    "num_comments": 41,
+    "tags": [],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=48359232",
+      "type": "story"
+    },
+    "scraped_at": "2026-06-02T05:56:40.111526",
+    "content_hash": "7fd12dc96bf6cef0"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1ttxs9c",
+    "title": "Mom buys daughter a Honda as a graduation gift, and this was her response",
+    "content": "&#32; submitted by &#32; /u/Conscious-Weight4569 &#32; to &#32; r/SipsTea [link] &#32; [comments]",
+    "author": "Conscious-Weight4569",
+    "url": "https://www.reddit.com/r/SipsTea/comments/1ttxs9c/mom_buys_daughter_a_honda_as_a_graduation_gift/",
+    "timestamp": "2026-06-01T16:38:02",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/SipsTea"
+    ],
+    "metadata": {
+      "subreddit": "r/SipsTea",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:34.825083",
+    "content_hash": "8ace0f552150541e"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "48359102",
+    "title": "The newest Instagram “exploit” is the goofiest I've seen",
+    "content": "<a href=\"https:&#x2F;&#x2F;krebsonsecurity.com&#x2F;2026&#x2F;06&#x2F;hackers-used-metas-ai-support-bot-to-seize-instagram-accounts&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;krebsonsecurity.com&#x2F;2026&#x2F;06&#x2F;hackers-used-metas-ai-su...</a>",
+    "author": "ssiddharth",
+    "url": "https://www.0xsid.com/blog/meta-account-takeover-fiasco",
+    "timestamp": "2026-06-01T16:31:42",
+    "score": 1545,
+    "num_comments": 95,
+    "tags": [],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=48359102",
+      "type": "story"
+    },
+    "scraped_at": "2026-06-02T05:56:35.614718",
+    "content_hash": "31aab034f524aea0"
+  },
+  {
+    "platform": "lobsters",
+    "post_id": "yohvez",
+    "title": "The art and engineering of Silpheed",
+    "content": "",
+    "author": "vbernat",
+    "url": "https://fabiensanglard.net/silpheed/",
+    "timestamp": "2026-06-01T16:13:28",
+    "score": 10,
+    "num_comments": 0,
+    "tags": [
+      "retrocomputing",
+      "reversing"
+    ],
+    "metadata": {
+      "comments_url": "https://lobste.rs/s/yohvez/art_engineering_silpheed",
+      "short_id_url": "https://lobste.rs/s/yohvez"
+    },
+    "scraped_at": "2026-06-02T05:56:43.370052",
+    "content_hash": "87d66d0ebd6d87be"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1ttwv1y",
+    "title": "How do you think Trump's presidency will end?",
+    "content": "&#32; submitted by &#32; /u/OccludedFug &#32; to &#32; r/AskReddit [link] &#32; [comments]",
+    "author": "OccludedFug",
+    "url": "https://www.reddit.com/r/AskReddit/comments/1ttwv1y/how_do_you_think_trumps_presidency_will_end/",
+    "timestamp": "2026-06-01T16:07:09",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/AskReddit"
+    ],
+    "metadata": {
+      "subreddit": "r/AskReddit",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:34.825006",
+    "content_hash": "cf55c27f3d1ef4a0"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "48357075",
+    "title": "CS336: Language Modeling from Scratch",
+    "content": "",
+    "author": "kristianpaul",
+    "url": "https://cs336.stanford.edu/",
+    "timestamp": "2026-06-01T14:10:32",
+    "score": 420,
+    "num_comments": 18,
+    "tags": [],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=48357075",
+      "type": "story"
+    },
+    "scraped_at": "2026-06-02T05:56:41.106693",
+    "content_hash": "5d97c03bbaec0a7e"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1ttt3et",
+    "title": "Problematic streamer \"Hasan\" has had his UK electronic travel authorisation revoked.",
+    "content": "&#32; submitted by &#32; /u/neveks &#32; to &#32; r/LivestreamFail [link] &#32; [comments]",
+    "author": "neveks",
+    "url": "https://www.reddit.com/r/LivestreamFail/comments/1ttt3et/problematic_streamer_hasan_has_had_his_uk/",
+    "timestamp": "2026-06-01T13:59:30",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/LivestreamFail"
+    ],
+    "metadata": {
+      "subreddit": "r/LivestreamFail",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:34.825189",
+    "content_hash": "204528b0a8b0bff3"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1ttsfrd",
+    "title": "Iran stops negotiations with U.S., vows to 'completely' block Strait of Hormuz: State media",
+    "content": "&#32; submitted by &#32; /u/Puginator &#32; to &#32; r/politics [link] &#32; [comments]",
+    "author": "Puginator",
+    "url": "https://www.reddit.com/r/politics/comments/1ttsfrd/iran_stops_negotiations_with_us_vows_to/",
+    "timestamp": "2026-06-01T13:35:20",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/politics"
+    ],
+    "metadata": {
+      "subreddit": "r/politics",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:34.825105",
+    "content_hash": "0f33bf8935d6e046"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3792460",
+    "title": "Running PyTorch fork-safe in Celery on macOS",
+    "content": "If you've ever seen this in your Celery logs:    Process 'ForkPoolWorker-7' pid:32839 exited with...",
+    "author": "sidswirl",
+    "url": "https://dev.to/sidswirl/running-pytorch-fork-safe-in-celery-on-macos-4h6a",
+    "timestamp": "2026-06-01T13:23:46",
+    "score": 5,
+    "num_comments": 1,
+    "tags": [
+      "python",
+      "celery"
+    ],
+    "metadata": {
+      "reading_time": 3,
+      "cover_image": null,
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:19.426241",
+    "content_hash": "3ab77b4ef6b8a1e5"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "48356312",
+    "title": "Launch HN: Expanse (YC P26) – Unlock Wasted GPU Capacity",
+    "content": "Hey HN, we’re Ismaeel, Eren, Yafet and Nikodem. We built Expanse (<a href=\"https:&#x2F;&#x2F;expanse.sh&#x2F;\">https:&#x2F;&#x2F;expanse.sh&#x2F;</a>) to increase the effective capacity of your HPC&#x2F;GPU clusters running schedulers&#x2F;orchestrators like Kubernetes and SLURM. We read the source code, job submission script, and the hardware a workload is about to run on to predict what the job actually needs before the cluster sees it. We also flag failures we think are about to happen and surface line-level optimisations the researcher can apply themselves.<p>The problem: Datacenters run at roughly 30% to 40% effective utilisation. Users request more resources than what they actually need, because of asymmetric risk: while over-requesting is bad because it’s expensive and wastes capacity that someone else could have used, under-requesting kills your job mid-run and you lose days of work. So everyone over-requests by two to three times.<p>We measured one national-scale HPC cluster for a month and from 122k jobs, 59% of the compute was wasted. At on-demand cloud rates for the same hardware, that’s roughly $8.5M of compute wasted in one month on one cluster. The pattern is similar in large scale compute industries as well, such as quant funds, AI labs, and manufacturing.<p>The four of us ran HPC and GPU training workloads at the largest quant funds and HPC facilities. Ismaeel did research at EPCC (Edinburgh’s Parallel Computing Centre, the UK’s national HPC site) under Adrian Jackson, where he built the first multimodal HPC resource predictor: a model that ingests job source code, submission scripts, hardware telemetry and cluster metadata in order to figure out how much compute will actually be needed. On a dataset of real workloads on EPCC’s own clusters it scored 34% better than any other baseline, and outperformed frontier general-purpose LLMs prompted on the same prediction task by roughly 8x. These results convinced us the problem was solvable with software.<",
+    "author": "ismaeel_bashir",
+    "url": "https://news.ycombinator.com/item?id=48356312",
+    "timestamp": "2026-06-01T13:05:02",
+    "score": 76,
+    "num_comments": 12,
+    "tags": [],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=48356312",
+      "type": "story"
+    },
+    "scraped_at": "2026-06-02T05:56:42.107899",
+    "content_hash": "f94d4e09f437d4f8"
+  },
+  {
+    "platform": "lobsters",
+    "post_id": "97uskt",
+    "title": "Hating AI is good, actually",
+    "content": "",
+    "author": "lproven",
+    "url": "https://www.thehandbasket.co/p/hating-ai-is-good-actually",
+    "timestamp": "2026-06-01T12:47:32",
+    "score": 19,
+    "num_comments": 2,
+    "tags": [
+      "vibecoding"
+    ],
+    "metadata": {
+      "comments_url": "https://lobste.rs/s/97uskt/hating_ai_is_good_actually",
+      "short_id_url": "https://lobste.rs/s/97uskt"
+    },
+    "scraped_at": "2026-06-02T05:56:43.370027",
+    "content_hash": "cacc250f41e1f7e0"
+  },
+  {
+    "platform": "lobsters",
+    "post_id": "pmkmil",
+    "title": "The Newest Instagram \"Exploit\" is the Goofiest I've Seen",
+    "content": "",
+    "author": "sinic",
+    "url": "https://www.0xsid.com/blog/meta-account-takeover-fiasco",
+    "timestamp": "2026-06-01T12:38:50",
+    "score": 20,
+    "num_comments": 9,
+    "tags": [
+      "security",
+      "vibecoding"
+    ],
+    "metadata": {
+      "comments_url": "https://lobste.rs/s/pmkmil/newest_instagram_exploit_is_goofiest_i_ve",
+      "short_id_url": "https://lobste.rs/s/pmkmil"
+    },
+    "scraped_at": "2026-06-02T05:56:43.370011",
+    "content_hash": "e2a45748cae30322"
+  },
+  {
+    "platform": "lobsters",
+    "post_id": "da3ffr",
+    "title": "The postmodern build system",
+    "content": "",
+    "author": "BasicallyEternity",
+    "url": "https://jade.fyi/blog/the-postmodern-build-system/",
+    "timestamp": "2026-06-01T12:29:39",
+    "score": 25,
+    "num_comments": 0,
+    "tags": [
+      "nix"
+    ],
+    "metadata": {
+      "comments_url": "https://lobste.rs/s/da3ffr/postmodern_build_system",
+      "short_id_url": "https://lobste.rs/s/da3ffr"
+    },
+    "scraped_at": "2026-06-02T05:56:43.370024",
+    "content_hash": "5a44710471a31b41"
+  },
+  {
+    "platform": "lobsters",
+    "post_id": "9vt4ng",
+    "title": "You Don't Love systemd Timers Enough",
+    "content": "",
+    "author": "edwardloveall",
+    "url": "https://blog.tjll.net/you-dont-love-systemd-timers-enough/",
+    "timestamp": "2026-06-01T12:28:15",
+    "score": 56,
+    "num_comments": 20,
+    "tags": [
+      "systemd"
+    ],
+    "metadata": {
+      "comments_url": "https://lobste.rs/s/9vt4ng/you_don_t_love_systemd_timers_enough",
+      "short_id_url": "https://lobste.rs/s/9vt4ng"
+    },
+    "scraped_at": "2026-06-02T05:56:43.369976",
+    "content_hash": "186102dc19caa232"
+  },
+  {
+    "platform": "lobsters",
+    "post_id": "uroflh",
+    "title": "Exploring the Japanese XD FirstClass Network BBS",
+    "content": "",
+    "author": "misty",
+    "url": "https://cdrom.ca/games/2026/05/30/xd.html",
+    "timestamp": "2026-06-01T11:30:23",
+    "score": 10,
+    "num_comments": 0,
+    "tags": [
+      "historical",
+      "retrocomputing"
+    ],
+    "metadata": {
+      "comments_url": "https://lobste.rs/s/uroflh/exploring_japanese_xd_firstclass",
+      "short_id_url": "https://lobste.rs/s/uroflh"
+    },
+    "scraped_at": "2026-06-02T05:56:43.370049",
+    "content_hash": "ffa6e52fb38047fa"
+  },
+  {
+    "platform": "lobsters",
+    "post_id": "vkoa7r",
+    "title": "github and the crime against software",
+    "content": "",
+    "author": "abnercoimbre",
+    "url": "https://eblog.fly.dev/githubbad.html",
+    "timestamp": "2026-06-01T10:36:49",
+    "score": 45,
+    "num_comments": 20,
+    "tags": [
+      "devops",
+      "distributed"
+    ],
+    "metadata": {
+      "comments_url": "https://lobste.rs/s/vkoa7r/github_crime_against_software",
+      "short_id_url": "https://lobste.rs/s/vkoa7r"
+    },
+    "scraped_at": "2026-06-02T05:56:43.370002",
+    "content_hash": "6a35c01b69c7f9be"
+  },
+  {
+    "platform": "lobsters",
+    "post_id": "uuvuhv",
+    "title": "Should you normalize RGB values by 255 or 256?",
+    "content": "",
+    "author": "LesleyLai",
+    "url": "https://30fps.net/pages/255-vs-256-division/",
+    "timestamp": "2026-06-01T08:30:13",
+    "score": 32,
+    "num_comments": 7,
+    "tags": [
+      "graphics",
+      "math"
+    ],
+    "metadata": {
+      "comments_url": "https://lobste.rs/s/uuvuhv/should_you_normalize_rgb_values_by_255_256",
+      "short_id_url": "https://lobste.rs/s/uuvuhv"
+    },
+    "scraped_at": "2026-06-02T05:56:43.370015",
+    "content_hash": "7b6fd805736eedf0"
+  },
+  {
+    "platform": "lobsters",
+    "post_id": "jhbndn",
+    "title": "Announcing Zstandard in Rust",
+    "content": "",
+    "author": "jmillikin",
+    "url": "https://trifectatech.org/blog/announcing-zstandard-in-rust/",
+    "timestamp": "2026-06-01T08:11:00",
+    "score": 80,
+    "num_comments": 15,
+    "tags": [
+      "rust"
+    ],
+    "metadata": {
+      "comments_url": "https://lobste.rs/s/jhbndn/announcing_zstandard_rust",
+      "short_id_url": "https://lobste.rs/s/jhbndn"
+    },
+    "scraped_at": "2026-06-02T05:56:43.369996",
+    "content_hash": "6576e88653825338"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3793653",
+    "title": "Building a sortable data-journalism page in Astro: 33K FARS records, sparklines, and the bugs that nearly broke it",
+    "content": "I just shipped a data-journalism page comparing truck-involved fatalities across 19 major US cities...",
+    "author": "marvin_bregiosa",
+    "url": "https://dev.to/marvin_bregiosa/building-a-sortable-data-journalism-page-in-astro-33k-fars-records-sparklines-and-the-bugs-that-55i",
+    "timestamp": "2026-06-01T07:27:03",
+    "score": 7,
+    "num_comments": 0,
+    "tags": [
+      "astro",
+      "python",
+      "data",
+      "webdev"
+    ],
+    "metadata": {
+      "reading_time": 8,
+      "cover_image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fbgiio3s2gqad8zh0d3hv.png",
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:19.426259",
+    "content_hash": "a979f39f1d16d6d7"
+  },
+  {
+    "platform": "lobsters",
+    "post_id": "aahxxs",
+    "title": "QBE - Compiler Backend: Version 1.3",
+    "content": "",
+    "author": "orib",
+    "url": "https://c9x.me/compile/release/qbe-1.3.html",
+    "timestamp": "2026-06-01T06:57:04",
+    "score": 82,
+    "num_comments": 13,
+    "tags": [
+      "compilers",
+      "release"
+    ],
+    "metadata": {
+      "comments_url": "https://lobste.rs/s/aahxxs/qbe_compiler_backend_version_1_3",
+      "short_id_url": "https://lobste.rs/s/aahxxs"
+    },
+    "scraped_at": "2026-06-02T05:56:43.370006",
+    "content_hash": "d8f921fd1e9eaf84"
+  },
+  {
+    "platform": "lobsters",
+    "post_id": "fv8ptx",
+    "title": "Tracing HTTP Requests with Go's net/http/httptrace",
+    "content": "",
+    "author": "klingtnet",
+    "url": "https://blainsmith.com/articles/httptrace-with-go/",
+    "timestamp": "2026-06-01T06:21:28",
+    "score": 23,
+    "num_comments": 6,
+    "tags": [
+      "debugging",
+      "go"
+    ],
+    "metadata": {
+      "comments_url": "https://lobste.rs/s/fv8ptx/tracing_http_requests_with_go_s_net_http",
+      "short_id_url": "https://lobste.rs/s/fv8ptx"
+    },
+    "scraped_at": "2026-06-02T05:56:43.370036",
+    "content_hash": "0b4b7d62aa8c0ca7"
+  },
+  {
+    "platform": "lobsters",
+    "post_id": "2wenns",
+    "title": "Arch Linux: Breaking changes for all users of `varnish`, which is renamed to `vinyl-cache`",
+    "content": "",
+    "author": "Foxboron",
+    "url": "https://archlinux.org/news/breaking-changes-for-all-users-of-varnish-which-is-renamed-to-vinyl-cache/",
+    "timestamp": "2026-06-01T06:05:31",
+    "score": 20,
+    "num_comments": 5,
+    "tags": [
+      "linux"
+    ],
+    "metadata": {
+      "comments_url": "https://lobste.rs/s/2wenns/arch_linux_breaking_changes_for_all_users",
+      "short_id_url": "https://lobste.rs/s/2wenns"
+    },
+    "scraped_at": "2026-06-02T05:56:43.370031",
+    "content_hash": "c3b75309c498b7cb"
+  },
+  {
+    "platform": "lobsters",
+    "post_id": "degtqh",
+    "title": "What are you doing this week?",
+    "content": "<p>What are you doing this week? Feel free to share!</p>\n<p>Keep in mind it’s OK to do nothing at all, too.</p>",
+    "author": "caius",
+    "url": "https://lobste.rs/s/degtqh/what_are_you_doing_this_week",
+    "timestamp": "2026-06-01T04:57:04",
+    "score": 19,
+    "num_comments": 48,
+    "tags": [
+      "ask",
+      "programming"
+    ],
+    "metadata": {
+      "comments_url": "https://lobste.rs/s/degtqh/what_are_you_doing_this_week",
+      "short_id_url": "https://lobste.rs/s/degtqh"
+    },
+    "scraped_at": "2026-06-02T05:56:43.370045",
+    "content_hash": "6dc05339cf8a1373"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3791709",
+    "title": "I Rebuilt My Karaoke App So Everyone's Phone Could Be a Remote",
+    "content": "This is a submission for the GitHub Finish-Up-A-Thon Challenge           What I Built   VKara is a...",
+    "author": "lehuygiang28",
+    "url": "https://dev.to/lehuygiang28/i-rebuilt-my-karaoke-app-so-everyones-phone-could-be-a-remote-4k8b",
+    "timestamp": "2026-06-01T00:47:27",
+    "score": 31,
+    "num_comments": 12,
+    "tags": [
+      "devchallenge",
+      "githubchallenge",
+      "githubcopilot",
+      "webdev"
+    ],
+    "metadata": {
+      "reading_time": 6,
+      "cover_image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fs37qo99jwb4fq6ymlofb.png",
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:44.038032",
+    "content_hash": "526e3a9c070577e8"
+  },
+  {
+    "platform": "lobsters",
+    "post_id": "4xllsb",
+    "title": "It's Not Just X. It's Y",
+    "content": "",
+    "author": "Yogthos",
+    "url": "https://mail.cyberneticforests.com/its-not-just-data-its-post-training/",
+    "timestamp": "2026-05-31T22:33:55",
+    "score": 56,
+    "num_comments": 14,
+    "tags": [
+      "ai",
+      "vibecoding"
+    ],
+    "metadata": {
+      "comments_url": "https://lobste.rs/s/4xllsb/it_s_not_just_x_it_s_y",
+      "short_id_url": "https://lobste.rs/s/4xllsb"
+    },
+    "scraped_at": "2026-06-02T05:56:43.370019",
+    "content_hash": "ab9cd82b7ad49e80"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3790143",
+    "title": "I Added a 71-Line Black Box to My Python Agent, Then Queried the $200 Crash With DuckDB",
+    "content": "A practical Python pattern for recording agent tool calls, sanitizing traces, stopping runaway runs, and querying failures with DuckDB.",
+    "author": "tahosin",
+    "url": "https://dev.to/tahosin/i-added-a-71-line-black-box-to-my-python-agent-then-queried-the-200-crash-with-duckdb-4h18",
+    "timestamp": "2026-05-31T16:54:50",
+    "score": 52,
+    "num_comments": 24,
+    "tags": [
+      "python",
+      "ai",
+      "debugging",
+      "tutorial"
+    ],
+    "metadata": {
+      "reading_time": 9,
+      "cover_image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fx-tahosin%2Fx-tahosin%2Fmain%2Fassets%2Fposts%2F2026-05-31-python-agent-black-box%2Fcover.png",
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:19.426254",
+    "content_hash": "24941f9bc26fb5d4"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "48344535",
+    "title": "Squillions: How Money Laundering Won",
+    "content": "<a href=\"https:&#x2F;&#x2F;archive.ph&#x2F;Tl5ci\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.ph&#x2F;Tl5ci</a>",
+    "author": "rwmj",
+    "url": "https://www.lrb.co.uk/the-paper/v48/n09/john-lanchester/squillions",
+    "timestamp": "2026-05-31T10:26:55",
+    "score": 55,
+    "num_comments": 10,
+    "tags": [],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=48344535",
+      "type": "story"
+    },
+    "scraped_at": "2026-06-02T05:56:40.616271",
+    "content_hash": "046f3f6893ae71d3"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3786280",
+    "title": "Streaming an LLM response, in 4 GIFs",
+    "content": "We have watched tokens stream in from an LLM before where they appeared one at a time, like the model...",
+    "author": "jasmin",
+    "url": "https://dev.to/jasmin/streaming-an-llm-response-in-4-gifs-16dh",
+    "timestamp": "2026-05-31T00:16:15",
+    "score": 20,
+    "num_comments": 8,
+    "tags": [
+      "ai",
+      "javascript",
+      "webdev",
+      "tutorial"
+    ],
+    "metadata": {
+      "reading_time": 5,
+      "cover_image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2F6ra75sjic8ape7c3wgqm.png",
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:44.038045",
+    "content_hash": "99ba50c8f9edc77e"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3780124",
+    "title": "I Made My AI Models Argue, Then Let Hermes Be the Judge",
+    "content": "A $0 multi-model decision agent: three LLMs debate, Hermes judges, and it learns who to trust.",
+    "author": "arqamwd",
+    "url": "https://dev.to/arqamwd/i-made-my-ai-models-argue-then-let-hermes-be-the-judge-5e6c",
+    "timestamp": "2026-05-30T16:00:54",
+    "score": 28,
+    "num_comments": 22,
+    "tags": [
+      "hermesagentchallenge",
+      "devchallenge",
+      "agents",
+      "ai"
+    ],
+    "metadata": {
+      "reading_time": 10,
+      "cover_image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fu5tswrazjdxvdqbz4j7t.png",
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:44.038035",
+    "content_hash": "14047f88d19dac4b"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "48337021",
+    "title": "KL Zero: KL divergence intuition game",
+    "content": "",
+    "author": "psarna",
+    "url": "https://klzero.sarna.dev",
+    "timestamp": "2026-05-30T15:04:39",
+    "score": 18,
+    "num_comments": 5,
+    "tags": [],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=48337021",
+      "type": "story"
+    },
+    "scraped_at": "2026-06-02T05:56:39.686729",
+    "content_hash": "d4db42be3eb363a7"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3778888",
+    "title": "Dev Opportunity Radar #1: A $100K AI Grant, Two Fellowships, and an AI Agent Resource",
+    "content": "TL;DR  I've missed a lot of opportunities simply because I didn't know they existed.  So every...",
+    "author": "hemapriya_kanagala",
+    "url": "https://dev.to/hemapriya_kanagala/dev-opportunity-radar-1-a-100k-ai-grant-two-fellowships-and-an-ai-agent-resource-2ja3",
+    "timestamp": "2026-05-29T14:19:10",
+    "score": 39,
+    "num_comments": 10,
+    "tags": [
+      "discuss",
+      "community",
+      "opportunities",
+      "resources"
+    ],
+    "metadata": {
+      "reading_time": 5,
+      "cover_image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fd3xqsw76tjg7lcfysdc8.jpeg",
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:44.038028",
+    "content_hash": "2b5ea9d8ab745102"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3773344",
+    "title": "🗓️ Monthly Dev Report: May 2026",
+    "content": "Hey everyone! I bring you my development journey on what I have discovered, accomplishments for this...",
+    "author": "francistrdev",
+    "url": "https://dev.to/francistrdev/monthly-dev-report-may-2026-3gjj",
+    "timestamp": "2026-05-29T14:17:56",
+    "score": 57,
+    "num_comments": 35,
+    "tags": [
+      "discuss",
+      "devjournal",
+      "programming",
+      "community"
+    ],
+    "metadata": {
+      "reading_time": 2,
+      "cover_image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2F0o5lqjogczrj8d3dcajh.gif",
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:44.038025",
+    "content_hash": "e33dbd440a59416b"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3597672",
+    "title": "What was your win this week?",
+    "content": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
+    "author": "jess",
+    "url": "https://dev.to/devteam/what-was-your-win-this-week-i1",
+    "timestamp": "2026-05-29T13:00:00",
+    "score": 50,
+    "num_comments": 47,
+    "tags": [
+      "discuss",
+      "weeklyretro"
+    ],
+    "metadata": {
+      "reading_time": 1,
+      "cover_image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fqfi7226r8a36s3k6mo1o.jpg",
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:44.038011",
+    "content_hash": "0385e286f12b731d"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "48321210",
+    "title": "Fooling around with encrypted reasoning blobs",
+    "content": "",
+    "author": "supermatou",
+    "url": "https://blog.cryptographyengineering.com/2026/05/29/fooling-around-with-encrypted-reasoning-blobs/",
+    "timestamp": "2026-05-29T10:06:47",
+    "score": 46,
+    "num_comments": 5,
+    "tags": [],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=48321210",
+      "type": "story"
+    },
+    "scraped_at": "2026-06-02T05:56:38.599260",
+    "content_hash": "988e988284d9c5cf"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3771991",
+    "title": "I Spent 10x Longer Debugging AI Code Than Writing It",
+    "content": "AI wrote the code in 30 seconds  Three lines A simple function I prompted it generated I copied It...",
+    "author": "harsh2644",
+    "url": "https://dev.to/harsh2644/i-spent-10x-longer-debugging-ai-code-than-writing-it-15h4",
+    "timestamp": "2026-05-28T14:53:02",
+    "score": 60,
+    "num_comments": 108,
+    "tags": [
+      "ai",
+      "programming",
+      "productivity",
+      "discuss"
+    ],
+    "metadata": {
+      "reading_time": 5,
+      "cover_image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fifo1i3m21ukeifvtu7j3.png",
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:44.038021",
+    "content_hash": "ead3b831544ca064"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3771843",
+    "title": "I Thought Coding Was The Job",
+    "content": "Two years ago, when I got my first freelance client, I was still in my final semester of college.  A...",
+    "author": "itsugo",
+    "url": "https://dev.to/itsugo/i-thought-coding-was-the-job-4bo7",
+    "timestamp": "2026-05-28T14:19:06",
+    "score": 96,
+    "num_comments": 68,
+    "tags": [
+      "freelance",
+      "career",
+      "learning",
+      "discuss"
+    ],
+    "metadata": {
+      "reading_time": 4,
+      "cover_image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Frm5q6658gtsgwqjzty5f.png",
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:44.038006",
+    "content_hash": "9cecb802c43cc531"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3768723",
+    "title": "AI Agents Are Great at 80% of Our Code. The Other 20% Is Why We Still Need Seniors.",
+    "content": "We let AI agents loose on a payment platform. They crushed the boring stuff. Then they silently broke...",
+    "author": "mickyarun",
+    "url": "https://dev.to/mickyarun/ai-agents-are-great-at-80-of-our-code-the-other-20-is-why-we-still-need-seniors-3lh5",
+    "timestamp": "2026-05-28T06:20:38",
+    "score": 25,
+    "num_comments": 28,
+    "tags": [
+      "ai",
+      "discuss",
+      "webdev",
+      "startup"
+    ],
+    "metadata": {
+      "reading_time": 6,
+      "cover_image": null,
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:44.038018",
+    "content_hash": "a8b7940d692d6829"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3739766",
+    "title": "Building an Offline-First Bushfire Response Platform With Hermes Agent",
+    "content": "This is a submission for the Hermes Agent Challenge: Build With Hermes Agent              What I...",
+    "author": "ujja",
+    "url": "https://dev.to/ujja/building-an-offline-first-bushfire-response-platform-with-hermes-agent-4m0a",
+    "timestamp": "2026-05-28T01:51:59",
+    "score": 17,
+    "num_comments": 17,
+    "tags": [
+      "hermesagentchallenge",
+      "devchallenge",
+      "agents"
+    ],
+    "metadata": {
+      "reading_time": 14,
+      "cover_image": null,
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:44.038050",
+    "content_hash": "90bb1b4524014a4b"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3761552",
+    "title": "Hermes Mentor — A Local AI Agent That Gets You Out of Tutorial Hell",
+    "content": "This is a submission for the Hermes Agent Challenge: Build With Hermes Agent              What I...",
+    "author": "aditya_007",
+    "url": "https://dev.to/aditya_007/hermes-mentor-a-local-ai-agent-that-gets-you-out-of-tutorial-hell-5910",
+    "timestamp": "2026-05-27T12:56:20",
+    "score": 27,
+    "num_comments": 23,
+    "tags": [
+      "hermesagentchallenge",
+      "devchallenge",
+      "agents",
+      "python"
+    ],
+    "metadata": {
+      "reading_time": 5,
+      "cover_image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2F7v5ohdvxoezqcjcc4igb.png",
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:44.038040",
+    "content_hash": "f4e5609f5c844c0e"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3759724",
+    "title": "How Are Developers Actually Using AI At Work?",
+    "content": "JSNation is coming soon, and besides my talk (I’ll drop the link in the comments so I don’t spam you...",
+    "author": "sylwia-lask",
+    "url": "https://dev.to/sylwia-lask/how-are-developers-actually-using-ai-at-work-4g9c",
+    "timestamp": "2026-05-27T07:11:18",
+    "score": 161,
+    "num_comments": 220,
+    "tags": [
+      "discuss",
+      "ai"
+    ],
+    "metadata": {
+      "reading_time": 4,
+      "cover_image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fngk99eulucbsklspxsw8.png",
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:44.037977",
+    "content_hash": "a1ba7e6efdcb0197"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3761174",
+    "title": "Reviving a 12K+ Star Abandoned Library: toastr-next v3 🍞",
+    "content": "This is a submission for the GitHub Finish-Up-A-Thon Challenge              What I...",
+    "author": "divyesh5981",
+    "url": "https://dev.to/divyesh5981/reviving-a-12k-star-abandoned-library-toastr-next-v3-25mf",
+    "timestamp": "2026-05-27T04:59:28",
+    "score": 43,
+    "num_comments": 30,
+    "tags": [
+      "devchallenge",
+      "githubchallenge",
+      "typescript",
+      "opensource"
+    ],
+    "metadata": {
+      "reading_time": 6,
+      "cover_image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2F0kt5kfyxrlii0bc368j5.png",
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:44.038015",
+    "content_hash": "ca59164ae41abcea"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3756670",
+    "title": "An LLM API call, in 4 GIFs",
+    "content": "This is the first post of series Building TinyAgent where we are going to build a small agent from...",
+    "author": "jasmin",
+    "url": "https://dev.to/jasmin/an-llm-api-call-in-4-gifs-33b1",
+    "timestamp": "2026-05-26T20:52:22",
+    "score": 81,
+    "num_comments": 59,
+    "tags": [
+      "llm",
+      "javascript",
+      "ai",
+      "beginners"
+    ],
+    "metadata": {
+      "reading_time": 4,
+      "cover_image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2F9z3v0i1m0zab0k0av91a.png",
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:44.037996",
+    "content_hash": "407aeb09f2c169d3"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3758929",
+    "title": "Top 7 Featured DEV Posts of the Week",
+    "content": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
+    "author": "jess",
+    "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-45na",
+    "timestamp": "2026-05-26T19:25:19",
+    "score": 80,
+    "num_comments": 29,
+    "tags": [
+      "top7",
+      "discuss"
+    ],
+    "metadata": {
+      "reading_time": 3,
+      "cover_image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fre5xs0i3tusrwrpbaj3e.jpg",
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:44.038001",
+    "content_hash": "9368c299df8faa22"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1tgg0f9",
+    "title": "What’s the biggest mistake beginners make while learning Python?",
+    "content": "I’ve noticed many beginners start learning Python because of AI, Data Science, and automation trends, but a lot of them lose motivation after a few weeks. Some focus only on watching tutorials without practicing, while others try to learn too many technologies at the same time. From your experience, what do you think is the biggest mistake beginners make while learning Python? Would also like to know what helped you improve faster while learning programming. &#32; submitted by &#32; /u/livewire_trichy &#32; to &#32; r/learnprogramming [link] &#32; [comments]",
+    "author": "livewire_trichy",
+    "url": "https://www.reddit.com/r/learnprogramming/comments/1tgg0f9/whats_the_biggest_mistake_beginners_make_while/",
+    "timestamp": "2026-05-18T08:11:57",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/learnprogramming"
+    ],
+    "metadata": {
+      "subreddit": "r/learnprogramming",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:17.427024",
+    "content_hash": "fe4baa0031ea1259"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1tcq1tq",
+    "title": "Anyone Interested in Learning AI/ML Together From Scratch?",
+    "content": "I want to start learning AI/ML from scratch because I really want to learn new skills and grow in this field. Right now, I am learning step by step starting from the basics like Python, machine learning, deep learning, and small projects. I know it can be difficult to learn alone, so I’m looking for people who are also interested in learning AI/ML together. We can share resources, help each other, practice regularly, and grow together. If you are also interested in AI/ML or planning to start learning, feel free to comment or DM me 🙂 Update as per requests I have made a server Join discord whoever wants https://discord.gg/MBM47BtKr &#32; submitted by &#32; /u/Ok_Drawing_4725 &#32; to &#32; r/MachineLearningJobs [link] &#32; [comments]",
+    "author": "Ok_Drawing_4725",
+    "url": "https://www.reddit.com/r/MachineLearningJobs/comments/1tcq1tq/anyone_interested_in_learning_aiml_together_from/",
+    "timestamp": "2026-05-14T06:45:03",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/MachineLearningJobs"
+    ],
+    "metadata": {
+      "subreddit": "r/MachineLearningJobs",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:25.671229",
+    "content_hash": "b828e3c87cb896c6"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "48100433",
+    "title": "If AI writes your code, why use Python?",
+    "content": "",
+    "author": "indigodaddy",
+    "url": "https://medium.com/@NMitchem/if-ai-writes-your-code-why-use-python-bf8c4ba1a055",
+    "timestamp": "2026-05-11T20:45:55",
+    "score": 919,
+    "num_comments": 980,
+    "tags": [
+      "story",
+      "author_indigodaddy",
+      "story_48100433"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=48100433"
+    },
+    "scraped_at": "2026-06-02T05:56:17.960993",
+    "content_hash": "53079ac67777b837"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1t6cqn1",
+    "title": "Is python still okay today?",
+    "content": "So, I am somewhat a slow learner, held back 2 years on college. Got a little bit more time during that 2 years and learned python, however, my friend laughed at me that its kinda weird. I&#39;m not that much good of a programmer but that laugh somehow got into me. Is python bad right now or am I just too late? &#32; submitted by &#32; /u/Alone-Magician-1077 &#32; to &#32; r/AskProgrammers [link] &#32; [comments]",
+    "author": "Alone-Magician-1077",
+    "url": "https://www.reddit.com/r/AskProgrammers/comments/1t6cqn1/is_python_still_okay_today/",
+    "timestamp": "2026-05-07T14:47:51",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/AskProgrammers"
+    ],
+    "metadata": {
+      "subreddit": "r/AskProgrammers",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:17.426752",
+    "content_hash": "d7e3473571f85d4a"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1t57jc6",
+    "title": "How to learn python?",
+    "content": "I started learning Python from YouTube a week ago. So far, I’ve covered topics like variables, data types, conditionals, lists, tuples, dictionaries, sets, and loops. However, I don’t feel confident about these concepts because I’ve mostly just watched lectures without practicing on my own. It feels like I’m rushing to complete all the videos instead of actually understanding Python deeply. I want proper guidance and good resources so I can learn Python effectively. &#32; submitted by &#32; /u/Aromatic_Wafer_7462 &#32; to &#32; r/learnpython [link] &#32; [comments]",
+    "author": "Aromatic_Wafer_7462",
+    "url": "https://www.reddit.com/r/learnpython/comments/1t57jc6/how_to_learn_python/",
+    "timestamp": "2026-05-06T09:11:43",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/learnpython"
+    ],
+    "metadata": {
+      "subreddit": "r/learnpython",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:17.426858",
+    "content_hash": "18796fb36aa2b01d"
+  },
+  {
+    "platform": "devto",
+    "post_id": "3611285",
+    "title": "The AI Inference Infrastructure Stack: A Developer's Guide to What's Actually Being Built in 2026",
+    "content": "If you've been watching AI news in 2026, you've probably noticed a shift. The conversation is no...",
+    "author": "alexmorgan_finwriter",
+    "url": "https://dev.to/alexmorgan_finwriter/the-ai-inference-infrastructure-stack-a-developers-guide-to-whats-actually-being-built-in-2026-4keo",
+    "timestamp": "2026-05-04T22:15:06",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "aimachinelearning"
+    ],
+    "metadata": {
+      "reading_time": 3,
+      "cover_image": null,
+      "type_of": "article"
+    },
+    "scraped_at": "2026-06-02T05:56:27.784441",
+    "content_hash": "265fc1d3b408afc5"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1sgjqfr",
+    "title": "OpenAI CEO Sam Altman's coworkers say he can barely code and doesn't understand basic machine learning",
+    "content": "A New Yorker report, based on interviews with OpenAI insiders, claims that CEO Sam Altman lacks strong coding and machine-learning expertise. Engineers told the publication he has limited programming experience and sometimes confuses basic AI terms. The report says Altman built influence through strategy and leadership rather than technical depth at the company. Former researcher Carroll Wainwright said he “sets up structures” but later removes them when constraints apply. A Microsoft executive warned that there is a “small but real chance” Altman could be remembered like past figures in financial scandals. &#32; submitted by &#32; /u/ComplexExternal4831 &#32; to &#32; r/GenAI4all [link] &#32; [comments]",
+    "author": "ComplexExternal4831",
+    "url": "https://www.reddit.com/r/GenAI4all/comments/1sgjqfr/openai_ceo_sam_altmans_coworkers_say_he_can/",
+    "timestamp": "2026-04-09T08:25:12",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/GenAI4all"
+    ],
+    "metadata": {
+      "subreddit": "r/GenAI4all",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:25.671433",
+    "content_hash": "a2535d10936d4806"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1sfmbb7",
+    "title": "Sam Altman's coworkers say he can barely code and misunderstands basic machine learning concepts",
+    "content": "A new expose reveals that OpenAI CEO Sam Altman might not be the technical mastermind his public image suggests. According to insiders and former coworkers interviewed by the New Yorker, Altman has a surprisingly shallow grasp of AI, struggles with basic machine learning terminology, and relies entirely on boardroom manipulation rather than programming skills. &#32; submitted by &#32; /u/EchoOfOppenheimer &#32; to &#32; r/ChatGPT [link] &#32; [comments]",
+    "author": "EchoOfOppenheimer",
+    "url": "https://www.reddit.com/r/ChatGPT/comments/1sfmbb7/sam_altmans_coworkers_say_he_can_barely_code_and/",
+    "timestamp": "2026-04-08T07:48:55",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/ChatGPT"
+    ],
+    "metadata": {
+      "subreddit": "r/ChatGPT",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:25.671261",
+    "content_hash": "882f95cfe5c79759"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1sflofi",
+    "title": "Considering AI & Machine Learning as a Career – Is It Still Worth It?",
+    "content": "Hello everyone, I am planning to start my career in AI and Machine Learning. I have researched a lot and was ready to begin learning, but I have heard that the field is already overcrowded. I want to know: Is Machine Learning still a good career choice in today’s job market? Will it continue to be in demand in the future, or is it becoming too saturated? Are there better alternatives that offer strong opportunities and growth? I would really appreciate insights from people working in AI/ML or anyone who has researched the global tech job market. Thank You. &#32; submitted by &#32; /u/This_Strategy129 &#32; to &#32; r/learnmachinelearning [link] &#32; [comments]",
+    "author": "This_Strategy129",
+    "url": "https://www.reddit.com/r/learnmachinelearning/comments/1sflofi/considering_ai_machine_learning_as_a_career_is_it/",
+    "timestamp": "2026-04-08T07:08:29",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/learnmachinelearning"
+    ],
+    "metadata": {
+      "subreddit": "r/learnmachinelearning",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:25.671109",
+    "content_hash": "632565f0d4b0cd2c"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1rfyf8w",
+    "title": "Python jobs are extinct?",
+    "content": "hi I am a python developer and I cannot able to find any opportunity is recent in any community neither on LinkedIn the job market I think have collapsed do you think in alternative method which can help me land a job &#32; submitted by &#32; /u/Salt_Escape9103 &#32; to &#32; r/remotepython [link] &#32; [comments]",
+    "author": "Salt_Escape9103",
+    "url": "https://www.reddit.com/r/remotepython/comments/1rfyf8w/python_jobs_are_extinct/",
+    "timestamp": "2026-02-27T05:49:04",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/remotepython"
+    ],
+    "metadata": {
+      "subreddit": "r/remotepython",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:17.426989",
+    "content_hash": "154f4495562333dc"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1rfcolh",
+    "title": "Python in 2026?",
+    "content": "I am currently at a stage where I am a beginner in coding, I am currently In 9th and I know basic HTML and basic python(syntax,if etc.) I am looking forward to have a career in computer background(ai/ml if still relevant at the time) , I am confused where to start.....At start which languages should I have strong base on? any suggested road maps or courses(paid or free). &#32; submitted by &#32; /u/PalpitationGlad4356 &#32; to &#32; r/learnprogramming [link] &#32; [comments]",
+    "author": "PalpitationGlad4356",
+    "url": "https://www.reddit.com/r/learnprogramming/comments/1rfcolh/python_in_2026/",
+    "timestamp": "2026-02-26T15:11:10",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/learnprogramming"
+    ],
+    "metadata": {
+      "subreddit": "r/learnprogramming",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:17.426810",
+    "content_hash": "35e9eba7111ea3a8"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1refgux",
+    "title": "Has the current IRL state of AI and Machine Learning changed your opinion on in-game synths?",
+    "content": "Funny enough, when Fallout 4 originally released I was all in on “synths should be protected, they’re people just like everyone else.” But now that we’ve seen huge strides in real life with AI and machine learning, almost masquerading as having a personality, I’m finding myself inadvertently WAY more apprehensive to synths when I’m playing FO4. Hot take, I feel similar even with Nick Valentine now, as lovable as his personality is he is not a real person. Whenever I’m using an AI chatbot to generate something or ask a question, like Copilot or GPT, I almost find myself cringing at the bot trying to emulate a personality. I actually wish it was a feature I could disable outright. I feel like a machine masquerading as a living human being, and even worse, actively trying to blend in as just another human, is genuinely, horribly dangerous. I disagree with the Brotherhood’s bigotry in most cases, but I’m starting to think they’re correct when it comes to synths. They simply shouldn’t exist. What are your thoughts? &#32; submitted by &#32; /u/BUR6S &#32; to &#32; r/fo4 [link] &#32; [comments]",
+    "author": "BUR6S",
+    "url": "https://www.reddit.com/r/fo4/comments/1refgux/has_the_current_irl_state_of_ai_and_machine/",
+    "timestamp": "2026-02-25T14:58:36",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/fo4"
+    ],
+    "metadata": {
+      "subreddit": "r/fo4",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:25.671392",
+    "content_hash": "5e83c15f7f1b0edd"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1q96zhx",
+    "title": "I fucking hate python",
+    "content": "&#32; submitted by &#32; /u/sorynth_3 &#32; to &#32; r/programmingmemes [link] &#32; [comments]",
+    "author": "sorynth_3",
+    "url": "https://www.reddit.com/r/programmingmemes/comments/1q96zhx/i_fucking_hate_python/",
+    "timestamp": "2026-01-10T15:32:02",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/programmingmemes"
+    ],
+    "metadata": {
+      "subreddit": "r/programmingmemes",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:17.426773",
+    "content_hash": "9233b3f17f555c8b"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1pymm61",
+    "title": "We hate generative AI, but how do we feel about Machine Learning AI.",
+    "content": "I hate generative AI and surly you do to. But what is you opinion in Machine Learning AI. For those not in the know (which I doubt because more often that not anti-ai people know a lot more about the technology than you average AI bro), where as Generative AI more often than not steals Data and outputs whatever is the most probable thing that correlate to the prompts. Generative AI is a probability Algorithm. Yes an Algorithm not AI as AI is just a buzz word used by tech bros that do not even begin to understand the theology. Meanwhile Machine Learning AI actually you know, learns on it&#39;s own through trail and error, trough mistakes. Machine Learning AI&#39;s are only given a very simple baseline of rules which simulate basic instinctual functions (the need to hunt, the constrains of their body, the fear of death, their need to do certain things like guarding a objective for example) , for example the movement of the robots from the game arc raiders are Machine Learned Movements, these Robots learned how to walk, learned how to stabilize them selfs if one of their legs for example is missing or broken. Machine Learning AI is also the closest thing we have to true Artificial Intelligence, which even if tech bros would know that they&#39;d never archive as fistly the AI data would need to be left alone and not controlled or tampers with by someone and secondly that AI would have to be raised like a child so it actually reaches intelligence and the growing of an &quot;I am&quot;. And no tech bro is intelligent enough for that or can suppress his ego and greed long enough to not try and control and commercialize that AI. So what&#39;s you opinion / understanding of the whole mater? &#32; submitted by &#32; /u/Wolfcrafter_HD &#32; to &#32; r/antiai [link] &#32; [comments]",
+    "author": "Wolfcrafter_HD",
+    "url": "https://www.reddit.com/r/antiai/comments/1pymm61/we_hate_generative_ai_but_how_do_we_feel_about/",
+    "timestamp": "2025-12-29T13:42:56",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/antiai"
+    ],
+    "metadata": {
+      "subreddit": "r/antiai",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:25.671177",
+    "content_hash": "a9098997f92631dd"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1pe8r7k",
+    "title": "This AI is learning bro",
+    "content": "I think one of the most impressive/ creepy things about this game is the AI learning. Especially given it’s a game about machines “taking over” the surface. I swear I’ve encountered bombadiers seeking cover, and firing behind trees while the spotters do their job. Leapers not engaging you if your in a building they can’t leap into. Hornets falling back while reloading their shots. I know people say they have set patterns and the ai isn’t learning, but I think that take is about as based as “there’s no matchmaking”. As a level like 16 I’ve never fought against someone with an epic gun EVER. There is for sure some sort of gun based MM. and arc raiders was made by AI to wargame its war vs humanity XD &#32; submitted by &#32; /u/Jess_photographic &#32; to &#32; r/ARC_Raiders [link] &#32; [comments]",
+    "author": "Jess_photographic",
+    "url": "https://www.reddit.com/r/ARC_Raiders/comments/1pe8r7k/this_ai_is_learning_bro/",
+    "timestamp": "2025-12-04T19:06:28",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/ARC_Raiders"
+    ],
+    "metadata": {
+      "subreddit": "r/ARC_Raiders",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:25.671510",
+    "content_hash": "06a391b3745d96f4"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1p9mnpb",
+    "title": "My first python project",
+    "content": "Just built my first Python project , I know it&#39;s basic but I’m super thrilled, From writing those first lines of code to finally seeing the correct output on my screen — the joy was unmatched. This small win has boosted my confidence, and I’m excited to keep learning and building more. &#32; submitted by &#32; /u/dravid06 &#32; to &#32; r/PythonProjects2 [link] &#32; [comments]",
+    "author": "dravid06",
+    "url": "https://www.reddit.com/r/PythonProjects2/comments/1p9mnpb/my_first_python_project/",
+    "timestamp": "2025-11-29T11:24:06",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/PythonProjects2"
+    ],
+    "metadata": {
+      "subreddit": "r/PythonProjects2",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:17.426941",
+    "content_hash": "2194ea1837e2b936"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1p2uasm",
+    "title": "If you use GMail, AI (Gemini) was turned on yesterday by default and now scans all of your content for machine learning.",
+    "content": "If you use GMail, AI (Gemini) was turned on yesterday by default and now scans all of your content for machine learning. To turn off, go to Settings&gt;General and scroll down. Uncheck the box for &quot;Smart features.&quot; There&#39;s other &quot;Smart&quot; add-ons as well, but that&#39;s the one that reads your content. &#32; submitted by &#32; /u/lkl34 &#32; to &#32; r/pcmasterrace [link] &#32; [comments]",
+    "author": "lkl34",
+    "url": "https://www.reddit.com/r/pcmasterrace/comments/1p2uasm/if_you_use_gmail_ai_gemini_was_turned_on/",
+    "timestamp": "2025-11-21T09:32:16",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/pcmasterrace"
+    ],
+    "metadata": {
+      "subreddit": "r/pcmasterrace",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:25.671290",
+    "content_hash": "301fb3bac5ea3777"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1omdwnk",
+    "title": "List of functions in Python",
+    "content": "Hello, Is a list with the same visual appearance as in the image also available in Python? &#32; submitted by &#32; /u/Working_Dress9277 &#32; to &#32; r/PythonLearning [link] &#32; [comments]",
+    "author": "Working_Dress9277",
+    "url": "https://www.reddit.com/r/PythonLearning/comments/1omdwnk/list_of_functions_in_python/",
+    "timestamp": "2025-11-02T10:26:49",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/PythonLearning"
+    ],
+    "metadata": {
+      "subreddit": "r/PythonLearning",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:17.426964",
+    "content_hash": "b0a071ea060f790e"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1om9bqv",
+    "title": "Man hiking through the Pantanal in Brazil came across this python",
+    "content": "&#32; submitted by &#32; /u/New_Libran &#32; to &#32; r/interestingasfuck [link] &#32; [comments]",
+    "author": "New_Libran",
+    "url": "https://www.reddit.com/r/interestingasfuck/comments/1om9bqv/man_hiking_through_the_pantanal_in_brazil_came/",
+    "timestamp": "2025-11-02T05:29:30",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/interestingasfuck"
+    ],
+    "metadata": {
+      "subreddit": "r/interestingasfuck",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:17.427043",
+    "content_hash": "4d19f6dfe4a08a5e"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "45751400",
+    "title": "Uv is the best thing to happen to the Python ecosystem in a decade",
+    "content": "",
+    "author": "todsacerdoti",
+    "url": "https://emily.space/posts/251023-uv",
+    "timestamp": "2025-10-29T18:57:29",
+    "score": 2214,
+    "num_comments": 1324,
+    "tags": [
+      "story",
+      "author_todsacerdoti",
+      "story_45751400"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=45751400"
+    },
+    "scraped_at": "2026-06-02T05:56:17.960955",
+    "content_hash": "604653a2a3c55dfc"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1obwkbb",
+    "title": "How I learned Python",
+    "content": "I spent the last year learning Python and producing an animated Discord bot with thermal monitoring, persistent learning, deterministic particle effects, and a lot more. It&#39;s a lot of work but I was able to learn an insane amount quickly. I was wondering if anyone wanted help getting going on Python? Im a teacher professionally and think the way I learned was really accelerated. I was going to offer it to others if anyone needs help. Let me know! &#32; submitted by &#32; /u/DaSettingsPNGN &#32; to &#32; r/PythonLearning [link] &#32; [comments]",
+    "author": "DaSettingsPNGN",
+    "url": "https://www.reddit.com/r/PythonLearning/comments/1obwkbb/how_i_learned_python/",
+    "timestamp": "2025-10-20T22:56:45",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/PythonLearning"
+    ],
+    "metadata": {
+      "subreddit": "r/PythonLearning",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:17.426718",
+    "content_hash": "79d98c33f35e7304"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1ndg53r",
+    "title": "Dropout's video hosting platform was just acquired by a firm that uses AI machine learning in their other business.",
+    "content": "This feels relevant considering everyone&#39;s outspokenness on generative AI, machine learning, and the overall shitification of creatives. It&#39;s highly probable that Vimeo will start using their users content for such considering it&#39;s what Bending Spoons did with WeTransfer already. I knew Vimeo&#39;s days are numbered but this sucks. You either die the (creative)hero or live long enough to see yourself become the (venture capitalist)villain. &#32; submitted by &#32; /u/Canon_Cowboy &#32; to &#32; r/dropout [link] &#32; [comments]",
+    "author": "Canon_Cowboy",
+    "url": "https://www.reddit.com/r/dropout/comments/1ndg53r/dropouts_video_hosting_platform_was_just_acquired/",
+    "timestamp": "2025-09-10T14:44:10",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/dropout"
+    ],
+    "metadata": {
+      "subreddit": "r/dropout",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:25.671320",
+    "content_hash": "9832c2fc457ec35d"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1n5liev",
+    "title": "A alligator was found in the stomach of python by the national workers.",
+    "content": "&#32; submitted by &#32; /u/Kindly_Department142 &#32; to &#32; r/interestingasfuck [link] &#32; [comments]",
+    "author": "Kindly_Department142",
+    "url": "https://www.reddit.com/r/interestingasfuck/comments/1n5liev/a_alligator_was_found_in_the_stomach_of_python_by/",
+    "timestamp": "2025-09-01T10:50:53",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/interestingasfuck"
+    ],
+    "metadata": {
+      "subreddit": "r/interestingasfuck",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:17.427063",
+    "content_hash": "00a51e19808509d9"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1l22v73",
+    "title": "So tired of python",
+    "content": "I&#39;ve been working with python for roughly 10 years, and I think I&#39;ve hated the language for the last five. Since I work in AI/ML I&#39;m kind of stuck with it since it&#39;s basically industry standard and my company&#39;s entire tech stack revolves around it. I used to have good reasons (pure python is too slow for anything which discourages any kind of algorithm analysis because just running a for loop is too much overhead even for simple matrix multiplication, as one such example) but lately I just hate it. I&#39;m reminded of posts by people searching for reasons to leave their SO. I don&#39;t like interpreted white space. I hate dynamic typing. Pass by object reference is the worst way to pass variables. Everything is a dictionary. I can&#39;t stand name == main . I guess I&#39;m hoping someone here can break my negative thought spiral and get me to enjoy python again. I&#39;m sure the grass is always greener, but I took a C++ course and absolutely loved the language. Wrote a few programs for fun in it. Lately everything but JS looks appealing, but I love my work so I&#39;m still stuck for now. Even a simple &quot;I&#39;ve worked in X language, they all have problems&quot; from a few folks would be nice. &#32; submitted by &#32; /u/todofwar &#32; to &#32; r/Python [link] &#32; [comments]",
+    "author": "todofwar",
+    "url": "https://www.reddit.com/r/Python/comments/1l22v73/so_tired_of_python/",
+    "timestamp": "2025-06-03T04:24:26",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/Python"
+    ],
+    "metadata": {
+      "subreddit": "r/Python",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:17.426909",
+    "content_hash": "781305be89cf8d56"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "43918484",
+    "title": "Ty: A fast Python type checker and language server",
+    "content": "",
+    "author": "arathore",
+    "url": "https://github.com/astral-sh/ty",
+    "timestamp": "2025-05-07T17:32:26",
+    "score": 916,
+    "num_comments": 287,
+    "tags": [
+      "story",
+      "author_arathore",
+      "story_43918484"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=43918484"
+    },
+    "scraped_at": "2026-06-02T05:56:17.961001",
+    "content_hash": "25f52cb90d46d5a5"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "1kam6f6",
+    "title": "AI model predicts adult ADHD using virtual reality and eye movement data. Study found that their machine learning model could distinguish adults with ADHD from those without the condition 81% of the time when tested on an independent sample.",
+    "content": "&#32; submitted by &#32; /u/mvea &#32; to &#32; r/science [link] &#32; [comments]",
+    "author": "mvea",
+    "url": "https://www.reddit.com/r/science/comments/1kam6f6/ai_model_predicts_adult_adhd_using_virtual/",
+    "timestamp": "2025-04-29T12:01:33",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/science"
+    ],
+    "metadata": {
+      "subreddit": "r/science",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:25.671452",
+    "content_hash": "da80cb92b7d791d2"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "43820228",
+    "title": "Show HN: I built a hardware processor that runs Python",
+    "content": "Hi everyone,\nI built PyXL — a hardware processor that executes a custom assembly generated from Python programs, without using a traditional interpreter or virtual machine. It compiles Python -&gt; CPython Bytecode -&gt; Instruction set designed for direct hardware execution.<p>I’m sharing an early benchmark: a GPIO test where PyXL achieves a 480ns round-trip toggle — compared to 14-25 micro seconds on a MicroPython Pyboard - even though PyXL runs at a lower clock (100MHz vs. 168MHz).<p>The design is stack-based, fully pipelined, and preserves Python&#x27;s dynamic typing without static type restrictions.\nI independently developed the full stack — toolchain (compiler, linker, codegen), and hardware — to validate the core idea. Full technical details will be presented at PyCon 2025.<p>Demo and explanation here: <a href=\"https:&#x2F;&#x2F;runpyxl.com&#x2F;gpio\" rel=\"nofollow\">https:&#x2F;&#x2F;runpyxl.com&#x2F;gpio</a>\nHappy to answer any questions",
+    "author": "hwpythonner",
+    "url": "https://www.runpyxl.com/gpio",
+    "timestamp": "2025-04-28T11:44:54",
+    "score": 983,
+    "num_comments": 265,
+    "tags": [
+      "story",
+      "author_hwpythonner",
+      "story_43820228",
+      "show_hn"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=43820228"
+    },
+    "scraped_at": "2026-06-02T05:56:17.960983",
+    "content_hash": "b3268eba3eafff65"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "41104305",
+    "title": "FastHTML – Modern web applications in pure Python",
+    "content": "",
+    "author": "bpierre",
+    "url": "https://fastht.ml/",
+    "timestamp": "2024-07-29T22:18:01",
+    "score": 867,
+    "num_comments": 210,
+    "tags": [
+      "story",
+      "author_bpierre",
+      "story_41104305"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=41104305"
+    },
+    "scraped_at": "2026-06-02T05:56:17.961008",
+    "content_hash": "b49c699a1143442b"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "38923741",
+    "title": "Python 3.13 Gets a JIT",
+    "content": "",
+    "author": "todsacerdoti",
+    "url": "https://tonybaloney.github.io/posts/python-gets-a-jit.html",
+    "timestamp": "2024-01-09T08:35:58",
+    "score": 1081,
+    "num_comments": 521,
+    "tags": [
+      "story",
+      "author_todsacerdoti",
+      "story_38923741"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=38923741"
+    },
+    "scraped_at": "2026-06-02T05:56:17.960979",
+    "content_hash": "47a28a9a2dfc257b"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "37222191",
+    "title": "Microsoft is bringing Python to Excel",
+    "content": "",
+    "author": "Xeophon",
+    "url": "https://www.theverge.com/2023/8/22/23841167/microsoft-excel-python-integration-support",
+    "timestamp": "2023-08-22T13:10:09",
+    "score": 858,
+    "num_comments": 445,
+    "tags": [
+      "story",
+      "author_Xeophon",
+      "story_37222191"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=37222191"
+    },
+    "scraped_at": "2026-06-02T05:56:17.961013",
+    "content_hash": "d2d55a329ff12fa0"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "125apg3",
+    "title": "Open Letter calling for pausing GPT-4 and government regulation of AI signed by Gary Marcus, Emad Mostaque, Yoshua Bengio, and many other major names in AI/machine learning",
+    "content": "&#32; submitted by &#32; /u/DriftingKing &#32; to &#32; r/Futurology [link] &#32; [comments]",
+    "author": "DriftingKing",
+    "url": "https://www.reddit.com/r/Futurology/comments/125apg3/open_letter_calling_for_pausing_gpt4_and/",
+    "timestamp": "2023-03-29T02:39:12",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/Futurology"
+    ],
+    "metadata": {
+      "subreddit": "r/Futurology",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:25.671339",
+    "content_hash": "b994bd53e1735995"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "34436311",
+    "title": "Stop Calling Everything AI, Machine-Learning Pioneer Says (2021)",
+    "content": "",
+    "author": "neatze",
+    "url": "https://spectrum.ieee.org/stop-calling-everything-ai-machinelearning-pioneer-says",
+    "timestamp": "2023-01-19T03:18:25",
+    "score": 107,
+    "num_comments": 78,
+    "tags": [
+      "story",
+      "author_neatze",
+      "story_34436311"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=34436311"
+    },
+    "scraped_at": "2026-06-02T05:56:26.271669",
+    "content_hash": "2aad59c3bb3bd05e"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "31412110",
+    "title": "AI and Machine Learning – The Basics",
+    "content": "",
+    "author": "sblank",
+    "url": "https://steveblank.com/2022/05/17/artificial-intelligence-and-machine-learning-explained/",
+    "timestamp": "2022-05-17T15:26:46",
+    "score": 193,
+    "num_comments": 51,
+    "tags": [
+      "story",
+      "author_sblank",
+      "story_31412110"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=31412110"
+    },
+    "scraped_at": "2026-06-02T05:56:26.271661",
+    "content_hash": "0cae5fd324c5577b"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "rjln2y",
+    "title": "MIT Researchers Just Discovered an AI Mimicking the Brain on Its Own. A new study claims machine learning is starting to look a lot like human cognition.",
+    "content": "&#32; submitted by &#32; /u/izumi3682 &#32; to &#32; r/Futurology [link] &#32; [comments]",
+    "author": "izumi3682",
+    "url": "https://www.reddit.com/r/Futurology/comments/rjln2y/mit_researchers_just_discovered_an_ai_mimicking/",
+    "timestamp": "2021-12-19T01:30:57",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "r/Futurology"
+    ],
+    "metadata": {
+      "subreddit": "r/Futurology",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:25.671470",
+    "content_hash": "7e228733842c9ee7"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "29104047",
+    "title": "An oral history of Bank Python",
+    "content": "",
+    "author": "todsacerdoti",
+    "url": "https://calpaterson.com/bank-python.html",
+    "timestamp": "2021-11-04T06:21:38",
+    "score": 864,
+    "num_comments": 325,
+    "tags": [
+      "story",
+      "author_todsacerdoti",
+      "story_29104047"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=29104047"
+    },
+    "scraped_at": "2026-06-02T05:56:17.961010",
+    "content_hash": "87e5a089b9e2ba0a"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "28940823",
+    "title": "Stop Calling Everything AI, Machine-Learning Pioneer Says",
+    "content": "",
+    "author": "Hard_Space",
+    "url": "https://spectrum.ieee.org/stop-calling-everything-ai-machinelearning-pioneer-says",
+    "timestamp": "2021-10-21T05:51:52",
+    "score": 223,
+    "num_comments": 118,
+    "tags": [
+      "story",
+      "author_Hard_Space",
+      "story_28940823"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=28940823"
+    },
+    "scraped_at": "2026-06-02T05:56:26.271658",
+    "content_hash": "bade3037890993a5"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "28880782",
+    "title": "A viable solution for Python concurrency",
+    "content": "",
+    "author": "zorgmonkey",
+    "url": "https://lwn.net/SubscriberLink/872869/0e62bba2db51ec7a/",
+    "timestamp": "2021-10-15T17:54:27",
+    "score": 841,
+    "num_comments": 358,
+    "tags": [
+      "story",
+      "author_zorgmonkey",
+      "story_28880782"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=28880782"
+    },
+    "scraped_at": "2026-06-02T05:56:17.961016",
+    "content_hash": "3e7b26f26595dbe3"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "28300951",
+    "title": "Prettymaps: Small Python library to draw customized maps from OpenStreetMap data",
+    "content": "",
+    "author": "sebg",
+    "url": "https://github.com/marceloprates/prettymaps",
+    "timestamp": "2021-08-25T12:48:26",
+    "score": 982,
+    "num_comments": 74,
+    "tags": [
+      "story",
+      "author_sebg",
+      "story_28300951"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=28300951"
+    },
+    "scraped_at": "2026-06-02T05:56:17.960987",
+    "content_hash": "228b39042455cdd2"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "27593772",
+    "title": "A from-scratch tour of Bitcoin in Python",
+    "content": "",
+    "author": "yigitdemirag",
+    "url": "https://karpathy.github.io/2021/06/21/blockchain/",
+    "timestamp": "2021-06-22T16:30:43",
+    "score": 1208,
+    "num_comments": 277,
+    "tags": [
+      "story",
+      "author_yigitdemirag",
+      "story_27593772"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=27593772"
+    },
+    "scraped_at": "2026-06-02T05:56:17.960976",
+    "content_hash": "9a7e5a5962f9e31c"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "26650738",
+    "title": "Stop Calling Everything AI, Machine-Learning Pioneer Says",
+    "content": "",
+    "author": "tmfi",
+    "url": "https://spectrum.ieee.org/the-institute/ieee-member-news/stop-calling-everything-ai-machinelearning-pioneer-says",
+    "timestamp": "2021-03-31T18:03:30",
+    "score": 253,
+    "num_comments": 125,
+    "tags": [
+      "story",
+      "author_tmfi",
+      "story_26650738"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=26650738"
+    },
+    "scraped_at": "2026-06-02T05:56:26.271648",
+    "content_hash": "7b58444a66a42d52"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "t5_2qeibm",
+    "title": "PythonLearning",
+    "content": "Everything about learning the Python programming language. Ask questions, give recommendations, explain concepts, show projects, demo free tools, compare courses, ... [link]",
+    "author": "DaisyBlue00",
+    "url": "https://www.reddit.com/r/PythonLearning/",
+    "timestamp": "2020-06-08T22:47:13",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "PythonLearning"
+    ],
+    "metadata": {
+      "subreddit": "PythonLearning",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:17.426640",
+    "content_hash": "064229f784c9ac42"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "20915746",
+    "title": "Sunsetting Python 2",
+    "content": "",
+    "author": "azizsaya",
+    "url": "https://www.python.org/doc/sunset-python-2/",
+    "timestamp": "2019-09-09T06:43:24",
+    "score": 1616,
+    "num_comments": 704,
+    "tags": [
+      "story",
+      "author_azizsaya",
+      "story_20915746"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=20915746"
+    },
+    "scraped_at": "2026-06-02T05:56:17.960966",
+    "content_hash": "4c4bc7915fa8098f"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "20672051",
+    "title": "Python Is Eating the World",
+    "content": "",
+    "author": "gilad",
+    "url": "https://www.zdnet.com/article/python-is-eating-the-world-how-one-developers-side-project-became-the-hottest-programming-language-on-the-planet/",
+    "timestamp": "2019-08-12T03:00:14",
+    "score": 879,
+    "num_comments": 957,
+    "tags": [
+      "story",
+      "author_gilad",
+      "story_20672051"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=20672051"
+    },
+    "scraped_at": "2026-06-02T05:56:17.961004",
+    "content_hash": "4588eb9e81f57647"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "19233401",
+    "title": "Best of Arxiv.org for AI, Machine Learning, and Deep Learning – January 2019",
+    "content": "",
+    "author": "ghosthamlet",
+    "url": "https://insidebigdata.com/2019/02/20/best-of-arxiv-org-for-ai-machine-learning-and-deep-learning-january-2019/",
+    "timestamp": "2019-02-23T14:21:16",
+    "score": 87,
+    "num_comments": 15,
+    "tags": [
+      "story",
+      "author_ghosthamlet",
+      "story_19233401"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=19233401"
+    },
+    "scraped_at": "2026-06-02T05:56:26.271672",
+    "content_hash": "360a0069bad33651"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "t5_fnrmm",
+    "title": "Where the rookies roam",
+    "content": "A place for people who are learning the programming language 'Python' to come and apply their new skills on actual projects, and get feedback. [link]",
+    "author": "[unknown]",
+    "url": "https://www.reddit.com/r/PythonProjects2/",
+    "timestamp": "2018-02-10T22:31:14",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "PythonProjects2"
+    ],
+    "metadata": {
+      "subreddit": "PythonProjects2",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:17.426682",
+    "content_hash": "200f3663339fec89"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "16027942",
+    "title": "Best of ArXiv.org for AI, Machine Learning, and Deep Learning – November 2017",
+    "content": "",
+    "author": "ghosthamlet",
+    "url": "https://insidebigdata.com/2017/11/27/best-of-arxiv-for-machine-learning-february-2016/",
+    "timestamp": "2017-12-29T06:10:54",
+    "score": 83,
+    "num_comments": 9,
+    "tags": [
+      "story",
+      "author_ghosthamlet",
+      "story_16027942"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=16027942"
+    },
+    "scraped_at": "2026-06-02T05:56:26.271674",
+    "content_hash": "de2a2c58df7c95b7"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "15941545",
+    "title": "Leveraging RISC-V for AI and Machine Learning",
+    "content": "",
+    "author": "rbanffy",
+    "url": "http://www.eenewseurope.com/news/leveraging-risc-v-ai-and-machine-learning",
+    "timestamp": "2017-12-16T19:48:55",
+    "score": 61,
+    "num_comments": 10,
+    "tags": [
+      "story",
+      "author_rbanffy",
+      "story_15941545"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=15941545"
+    },
+    "scraped_at": "2026-06-02T05:56:26.271680",
+    "content_hash": "ab2d5c2464dca1a2"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "15787023",
+    "title": "Norvig's Python programs to practice or demonstrate skills",
+    "content": "",
+    "author": "federicoponzi",
+    "url": "https://github.com/norvig/pytudes",
+    "timestamp": "2017-11-27T13:15:30",
+    "score": 937,
+    "num_comments": 84,
+    "tags": [
+      "story",
+      "author_federicoponzi",
+      "story_15787023"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=15787023"
+    },
+    "scraped_at": "2026-06-02T05:56:17.960990",
+    "content_hash": "572f3b6b5c97cbed"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "15378121",
+    "title": "EFF: Stupid patents are dragging down AI and machine learning",
+    "content": "",
+    "author": "Deinos",
+    "url": "https://arstechnica.com/tech-policy/2017/10/eff-stupid-patents-are-dragging-down-ai-and-machine-learning/",
+    "timestamp": "2017-10-01T14:52:17",
+    "score": 239,
+    "num_comments": 139,
+    "tags": [
+      "story",
+      "author_Deinos",
+      "story_15378121"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=15378121"
+    },
+    "scraped_at": "2026-06-02T05:56:26.271652",
+    "content_hash": "d3339ecfdd9e33bc"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "14950322",
+    "title": "Why AI and machine learning researchers are beginning to embrace PyTorch",
+    "content": "",
+    "author": "rfreytag",
+    "url": "https://www.oreilly.com/ideas/why-ai-and-machine-learning-researchers-are-beginning-to-embrace-pytorch",
+    "timestamp": "2017-08-07T19:12:42",
+    "score": 54,
+    "num_comments": 12,
+    "tags": [
+      "story",
+      "author_rfreytag",
+      "story_14950322"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=14950322"
+    },
+    "scraped_at": "2026-06-02T05:56:26.271683",
+    "content_hash": "9e615cd2e363839d"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "14764700",
+    "title": "A Curated List of AI and Machine Learning Resources from Around the Web",
+    "content": "",
+    "author": "RobbieStats",
+    "url": "https://unsupervisedmethods.com/my-curated-list-of-ai-and-machine-learning-resources-from-around-the-web-9a97823b8524",
+    "timestamp": "2017-07-13T20:06:53",
+    "score": 185,
+    "num_comments": 11,
+    "tags": [
+      "story",
+      "author_RobbieStats",
+      "story_14764700"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=14764700"
+    },
+    "scraped_at": "2026-06-02T05:56:26.271664",
+    "content_hash": "638c7ac4e195fbed"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "14738280",
+    "title": "My Curated List of AI and Machine Learning Resources from Around the Web",
+    "content": "",
+    "author": "RobbieStats",
+    "url": "https://unsupervisedmethods.com/my-curated-list-of-ai-and-machine-learning-resources-from-around-the-web-9a97823b8524#32897235098296",
+    "timestamp": "2017-07-10T18:08:02",
+    "score": 36,
+    "num_comments": 0,
+    "tags": [
+      "story",
+      "author_RobbieStats",
+      "story_14738280"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=14738280"
+    },
+    "scraped_at": "2026-06-02T05:56:26.271685",
+    "content_hash": "c6f0225914141f0c"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "14597344",
+    "title": "Help EFF Track the Progress of AI and Machine Learning",
+    "content": "",
+    "author": "sinak",
+    "url": "https://www.eff.org/deeplinks/2017/06/help-eff-track-progress-ai-and-machine-learning",
+    "timestamp": "2017-06-20T18:47:40",
+    "score": 238,
+    "num_comments": 19,
+    "tags": [
+      "story",
+      "author_sinak",
+      "story_14597344"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=14597344"
+    },
+    "scraped_at": "2026-06-02T05:56:26.271655",
+    "content_hash": "472a369ebd4f9616"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "13319904",
+    "title": "Grumpy: Go running Python",
+    "content": "",
+    "author": "trotterdylan",
+    "url": "https://opensource.googleblog.com/2017/01/grumpy-go-running-python.html",
+    "timestamp": "2017-01-04T17:00:39",
+    "score": 1411,
+    "num_comments": 451,
+    "tags": [
+      "story",
+      "author_trotterdylan",
+      "story_13319904"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=13319904"
+    },
+    "scraped_at": "2026-06-02T05:56:17.960972",
+    "content_hash": "314d2b22a54513ee"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "12888370",
+    "title": "Brain-Like AI and Machine Learning",
+    "content": "",
+    "author": "edfernandez",
+    "url": "http://www.naiss.io/blog/2016/5/29/m76bvhww07z0algjbjmnl8gobjuakz",
+    "timestamp": "2016-11-07T02:26:13",
+    "score": 82,
+    "num_comments": 35,
+    "tags": [
+      "story",
+      "author_edfernandez",
+      "story_12888370"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=12888370"
+    },
+    "scraped_at": "2026-06-02T05:56:26.271677",
+    "content_hash": "b098fca564c09b2b"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "12352587",
+    "title": "How AI and Machine Learning Work at Apple",
+    "content": "",
+    "author": "firloop",
+    "url": "https://backchannel.com/an-exclusive-look-at-how-ai-and-machine-learning-work-at-apple-8dbfb131932b",
+    "timestamp": "2016-08-24T15:10:21",
+    "score": 328,
+    "num_comments": 143,
+    "tags": [
+      "story",
+      "author_firloop",
+      "story_12352587"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=12352587"
+    },
+    "scraped_at": "2026-06-02T05:56:26.271634",
+    "content_hash": "9e352e39029d6e0d"
+  },
+  {
+    "platform": "hackernews",
+    "post_id": "12317497",
+    "title": "The Difference Between AI, Machine Learning, and Deep Learning",
+    "content": "",
+    "author": "kercker",
+    "url": "https://blogs.nvidia.com/blog/2016/07/29/whats-difference-artificial-intelligence-machine-learning-deep-learning-ai/",
+    "timestamp": "2016-08-19T01:49:26",
+    "score": 288,
+    "num_comments": 101,
+    "tags": [
+      "story",
+      "author_kercker",
+      "story_12317497"
+    ],
+    "metadata": {
+      "hn_url": "https://news.ycombinator.com/item?id=12317497"
+    },
+    "scraped_at": "2026-06-02T05:56:26.271643",
+    "content_hash": "86fe77e2f63351e4"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "t5_3cqa1",
+    "title": "Learn Machine Learning",
+    "content": "Welcome to r/learnmachinelearning - a community of learners and educators passionate about machine learning! This is your space to ask questions, share resources, and grow together in understanding ML concepts - from basic principles to advanced techniques. Whether you're writing your first neural network or diving into transformers, you'll find supportive peers here. For ML research, /r/machinelearning For resume review, /r/engineeringresumes For ML engineers, /r/mlengineering [link]",
+    "author": "techrat_reddit",
+    "url": "https://www.reddit.com/r/learnmachinelearning/",
+    "timestamp": "2016-02-23T07:37:54",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "learnmachinelearning"
+    ],
+    "metadata": {
+      "subreddit": "learnmachinelearning",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:25.671054",
+    "content_hash": "f58a53a1c5296c94"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "t5_2xc8q",
+    "title": "Machine Learning work",
+    "content": "Discuss careers and jobs in AI, Machine Learning, and Data Science. Get advice preparing for interviews. [link]",
+    "author": "AwesomeRecruiter",
+    "url": "https://www.reddit.com/r/MachineLearningJobs/",
+    "timestamp": "2013-05-23T19:30:34",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "MachineLearningJobs"
+    ],
+    "metadata": {
+      "subreddit": "MachineLearningJobs",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:25.671022",
+    "content_hash": "92402e928ab4a21c"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "t5_2r3gv",
+    "title": "Machine Learning",
+    "content": "Beginners -&gt; /r/mlquestions or /r/learnmachinelearning , AGI -&gt; /r/singularity, career advices -&gt; /r/cscareerquestions, datasets -&gt; r/datasets [link]",
+    "author": "kunjaan",
+    "url": "https://www.reddit.com/r/MachineLearning/",
+    "timestamp": "2009-07-29T14:34:44",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "MachineLearning"
+    ],
+    "metadata": {
+      "subreddit": "MachineLearning",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:25.670987",
+    "content_hash": "8572c6ff606252b6"
+  },
+  {
+    "platform": "reddit",
+    "post_id": "t5_2qh0y",
+    "title": "Python",
+    "content": "The largest Python community for Reddit! Stay up to date with the latest news, packages, and meta information relating to the Python programming language. --- If you have questions or are new to Python use r/LearnPython [link]",
+    "author": "[unknown]",
+    "url": "https://www.reddit.com/r/Python/",
+    "timestamp": "2008-01-25T03:14:39",
+    "score": 0,
+    "num_comments": 0,
+    "tags": [
+      "Python"
+    ],
+    "metadata": {
+      "subreddit": "Python",
+      "source": "rss"
+    },
+    "scraped_at": "2026-06-02T05:56:17.426574",
+    "content_hash": "fd803993b462b05e"
+  }
+]

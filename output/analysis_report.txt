@@ -1,0 +1,90 @@
+╔════════════════════════════════════════════════════════════╗
+║  SOCIAL MEDIA SCRAPER — ANALYSIS REPORT                   ║
+╚════════════════════════════════════════════════════════════╝
+
+📊 PLATFORM DISTRIBUTION
+----------------------------------------
+  reddit            45  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ (33.1%)
+  hackernews        45  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ (33.1%)
+  devto             31  ▓▓▓▓▓▓▓▓▓▓▓ (22.8%)
+  lobsters          15  ▓▓▓▓▓ (11.0%)
+
+📈 ENGAGEMENT STATISTICS
+----------------------------------------
+  total_posts          136
+  avg_score            178.2
+  max_score            2214
+  min_score            0
+  median_score         20
+  avg_comments         69.0
+  max_comments         1324
+  total_engagement     33616
+
+🎭 SENTIMENT ANALYSIS
+----------------------------------------
+  Overall:    neutral
+  Avg Score:  0.081
+  neutral      104
+  positive     21
+  negative     11
+
+☁️  WORD FREQUENCY
+============================================================
+  WORD CLOUD (text representation)
+============================================================
+  learning           ███████████████████████████████████ (61)
+  python             █████████████████████████████████ (58)
+  link               █████████████████████████ (45)
+  machine            ███████████████████████ (41)
+  comments           ██████████████████████ (39)
+  submitted          █████████████████████ (38)
+  x2f                █████████████████████ (37)
+  like               █████████ (17)
+  agent              ████████ (14)
+  know               ███████ (13)
+  actually           ██████ (11)
+  one                █████ (10)
+  data               █████ (10)
+  built              █████ (10)
+  https              █████ (10)
+  now                █████ (10)
+  think              █████ (10)
+  job                █████ (10)
+  time               █████ (9)
+  also               █████ (9)
+============================================================
+
+🏆 TOP 5 POSTS BY SCORE
+----------------------------------------
+  1. [hackernews] Uv is the best thing to happen to the Python ecosy
+     Score: 2214 | Comments: 1324
+     https://emily.space/posts/251023-uv
+
+  2. [hackernews] Sunsetting Python 2
+     Score: 1616 | Comments: 704
+     https://www.python.org/doc/sunset-python-2/
+
+  3. [hackernews] The newest Instagram “exploit” is the goofiest I'v
+     Score: 1545 | Comments: 95
+     https://www.0xsid.com/blog/meta-account-takeover-fiasco
+
+  4. [hackernews] Grumpy: Go running Python
+     Score: 1411 | Comments: 451
+     https://opensource.googleblog.com/2017/01/grumpy-go-running-python.html
+
+  5. [hackernews] A from-scratch tour of Bitcoin in Python
+     Score: 1208 | Comments: 277
+     https://karpathy.github.io/2021/06/21/blockchain/
+
+📅 ACTIVITY TIMELINE
+----------------------------------------
+  2026-05-14  ▒ 1 posts (avg: 0.0)
+  2026-05-18  ▒ 1 posts (avg: 0.0)
+  2026-05-26  ▒ 2 posts (avg: 80.5)
+  2026-05-27  ▒▒ 3 posts (avg: 77.0)
+  2026-05-28  ▒▒▒ 4 posts (avg: 49.5)
+  2026-05-29  ▒▒▒ 4 posts (avg: 48.0)
+  2026-05-30  ▒ 2 posts (avg: 23.0)
+  2026-05-31  ▒▒▒ 4 posts (avg: 45.8)
+  2026-06-01  ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒ 36 posts (avg: 108.7)
+  2026-06-02  ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒ 20 posts (avg: 13.7)
